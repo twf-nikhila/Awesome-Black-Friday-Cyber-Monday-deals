@@ -6,11 +6,6 @@
 
 **2,500+ Hand-Picked Deals | Up to 95% OFF | Lifetime Access Available**
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![GitHub Stars](https://img.shields.io/github/stars/yourusername/black-friday-2025?style=social)](https://github.com/yourusername/black-friday-2025)
-[![Twitter Follow](https://img.shields.io/twitter/follow/yourhandle?style=social)](https://twitter.com/yourhandle)
-[![Daily Updates](https://img.shields.io/badge/Updates-Daily-brightgreen)]()
-
 [🚀 Quick Start](#-quick-start) • [💻 Dev Tools](#-development-tools-500-deals) • [🎨 Design](#-design-tools-380-deals) • [🤖 AI Tools](#-ai-tools-620-deals) 
 
 </div>
