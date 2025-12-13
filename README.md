@@ -6,7 +6,7 @@
 
 **2,500+ Hand-Picked Deals | Up to 95% OFF | Lifetime Access Available**
 
-[🚀 Quick Start](#-quick-start) • [💻 Dev Tools](#-development-tools-500-deals) • [🎨 Design](#-design-tools-380-deals) • [🤖 AI Tools](#-ai-tools-620-deals) 
+[🚀 Quick Start](#-quick-start) • [💻 Dev Tools](#-development-tools-500-deals) • [🎨 Design](#-design-tools-380-deals) • [🤖 AI Tools](#-ai-tools-620-deals---hottest-category) 
 
 </div>
 
