@@ -1,8 +1,5 @@
 # 🔥 BLACK FRIDAY 2025 - Save $50,000+ on Dev Tools | 2,500+ Verified Deals
 
-> **🎯 Last Updated:** December 2024 | **⏰ Live Countdown:** 11 months to Black Friday 2025!  
-> **💰 Total Savings Tracked:** $50,000+ | **📊 Success Rate:** 98.5% verified deals
-
 <div align="center">
 
 ### 💎 The Ultimate Black Friday Deal Hunter for Developers & Creators 💎
@@ -14,7 +11,7 @@
 [![Twitter Follow](https://img.shields.io/twitter/follow/yourhandle?style=social)](https://twitter.com/yourhandle)
 [![Daily Updates](https://img.shields.io/badge/Updates-Daily-brightgreen)]()
 
-[🚀 Quick Start](#-quick-start) • [💻 Dev Tools](#-development-tools-500-deals) • [🎨 Design](#-design-tools-380-deals) • [🤖 AI Tools](#-ai-tools-620-deals) • [📚 Courses](#-courses--learning-890-deals)
+[🚀 Quick Start](#-quick-start) • [💻 Dev Tools](#-development-tools-500-deals) • [🎨 Design](#-design-tools-380-deals) • [🤖 AI Tools](#-ai-tools-620-deals) 
 
 </div>
 
