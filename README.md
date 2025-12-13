@@ -7,7 +7,12 @@ A curated list of the best Black Friday and Cyber Monday deals for developers, d
 ## 📋 Table of Contents
 
 - [💻 Developer Tools](#-developer-tools)
-- [🤖 AI Tools & Services](#-ai-tools--services)
+- [🤖 AI Chat & Assistants](#-ai-chat--assistants)
+- [🧠 AI Writing & Content](#-ai-writing--content)
+- [🎨 AI Image & Video](#-ai-image--video)
+- [🔄 AI Automation & Workflow](#-ai-automation--workflow)
+- [📊 AI Data & RAG](#-ai-data--rag)
+- [🎙️ AI Voice & Audio](#️-ai-voice--audio)
 - [🎨 Design & Creative Tools](#-design--creative-tools)
 - [📝 Writing & Content Tools](#-writing--content-tools)
 - [📚 Books & Courses](#-books--courses)
@@ -50,29 +55,156 @@ A curated list of the best Black Friday and Cyber Monday deals for developers, d
 | [PyCharm](https://jetbrains.com/pycharm) | Python IDE | $89/year | 40% OFF first year |
 | [Postman](https://postman.com) | API platform | $12/month | 30% OFF annual plans |
 | [Insomnia](https://insomnia.rest) | API client | $8/month | 25% OFF - BFCM25 |
+| [Bruno](https://usebruno.com) | Open-source API client | Free | Open source |
+| [Hoppscotch](https://hoppscotch.io) | Open-source API tool | Free/Pro | Pro version deals |
+| [DBngin](https://dbngin.com) | Database version management | Free | Always free |
+| [Postico](https://eggerapps.at/postico2) | PostgreSQL client for Mac | $59 | 30% OFF - BLACKFRIDAY |
+| [Sequel Ace](https://sequel-ace.com) | MySQL/MariaDB database management | Free | Open source |
+| [Beekeeper Studio](https://beekeeperstudio.io) | Cross-platform SQL editor | Free/Ultimate | Ultimate 40% OFF |
+| [DevKinsta](https://kinsta.com/devkinsta) | Local WordPress development | Free | Always free |
+| [Local by Flywheel](https://localwp.com) | Local WordPress development | Free | Always free |
 
-## 🤖 AI Tools & Services
+## 🤖 AI Chat & Assistants
 
 | Name | Description | Regular Price | Discount Code & Terms |
 |------|-------------|---------------|----------------------|
+| [TypingMind](https://typingmind.com) | Better ChatGPT UI with features | $49 one-time | 40% OFF - BLACKFRIDAY40 |
 | [ChatGPT Plus](https://openai.com/chatgpt) | Advanced AI assistant | $20/month | N/A - Check for deals |
+| [Claude Pro](https://claude.ai) | Anthropic's AI assistant | $20/month | Check for promotions |
+| [Perplexity Pro](https://perplexity.ai) | AI-powered search & answer | $20/month | 30% OFF annual - BF30 |
+| [Poe](https://poe.com) | Access multiple AI models | $19.99/month | Check for deals |
+| [Raycast](https://raycast.com) | Productivity launcher with AI | Free/Pro $8/mo | Pro 50% OFF - FRIDAY50 |
+| [Msty](https://msty.app) | Local AI chat interface | Free | Always free |
+| [Jan](https://jan.ai) | Open-source ChatGPT alternative | Free | Always free |
+| [LM Studio](https://lmstudio.ai) | Run LLMs locally | Free | Always free |
+| [Ollama](https://ollama.ai) | Get up and running with LLMs | Free | Open source |
+| [GPT4All](https://gpt4all.io) | Run LLMs locally | Free | Open source |
+| [PrivateGPT](https://privategpt.io) | Chat with docs privately | Free | Open source |
+| [AnythingLLM](https://anythingllm.com) | All-in-one AI app | Free/Enterprise | Open source core |
+| [LibreChat](https://librechat.ai) | Enhanced ChatGPT clone | Free | Open source |
+| [ChatPad AI](https://chatpad.ai) | Privacy-first ChatGPT UI | Free | Always free |
+| [BetterChatGPT](https://bettergpt.chat) | Enhanced ChatGPT interface | Free | Open source |
+| [Mistral Chat](https://chat.mistral.ai) | Chat with Mistral AI | Free | Check for Pro deals |
+| [HuggingChat](https://huggingface.co/chat) | Open-source chat models | Free | Always free |
+| [Cohere](https://cohere.com) | Enterprise AI platform | Varies | Startup program |
+| [AI21 Studio](https://ai21.com) | Advanced language models | Free/Paid | Free tier available |
+
+## 🧠 AI Writing & Content
+
+| Name | Description | Regular Price | Discount Code & Terms |
+|------|-------------|---------------|----------------------|
 | [Jasper AI](https://jasper.ai) | AI content creation | $49/month | 40% OFF - BLACKFRIDAY25 |
 | [Copy.ai](https://copy.ai) | AI copywriting tool | $49/month | 50% OFF annual - BF2025 |
 | [Writesonic](https://writesonic.com) | AI writing assistant | $19/month | 40% OFF - CYBER40 |
+| [Rytr](https://rytr.me) | AI writing assistant | $9/month | 40% OFF annual - BF40 |
+| [Wordtune](https://wordtune.com) | AI writing companion | $24.99/month | 40% OFF annual |
+| [QuillBot](https://quillbot.com) | AI paraphrasing tool | $99.95/year | 50% OFF - BLACKFRIDAY50 |
+| [Grammarly](https://grammarly.com) | AI writing assistant | $144/year | 40% OFF Premium |
+| [ProWritingAid](https://prowritingaid.com) | Writing assistant | $120/year | 50% OFF Lifetime - BF50 |
+| [Hemingway Editor](https://hemingwayapp.com) | Writing clarity tool | $19.99 | 40% OFF - FRIDAY2025 |
+| [Notion AI](https://notion.so/product/ai) | AI in Notion workspace | $10/month | 25% OFF with annual |
+| [Otter.ai](https://otter.ai) | AI meeting notes | $16.99/month | 40% OFF Pro annual |
+| [Frase](https://frase.io) | AI SEO content tool | $44.99/month | 30% OFF - BFCM2025 |
+| [Surfer SEO](https://surferseo.com) | Content optimization | $59/month | 30% OFF - FRIDAY30 |
+| [Clearscope](https://clearscope.io) | Content optimization | $170/month | Enterprise deals available |
+| [MarketMuse](https://marketmuse.com) | AI content planning | $149/month | 25% OFF annual |
+| [Outwrite](https://outwrite.com) | AI writing assistant | $79.99/year | 40% OFF - BLACKFRIDAY |
+| [Compose AI](https://compose.ai) | AI writing autocomplete | Free/Premium | Premium deals |
+| [Moonbeam](https://gomoonbeam.com) | Long-form AI writing | $49/month | 30% OFF - FRIDAY30 |
+| [Sudowrite](https://sudowrite.com) | AI for creative writers | $19/month | Check for deals |
+| [NovelAI](https://novelai.net) | AI storytelling | $10/month | Check for promotions |
+
+## 🎨 AI Image & Video
+
+| Name | Description | Regular Price | Discount Code & Terms |
+|------|-------------|---------------|----------------------|
+| [Midjourney](https://midjourney.com) | AI image generation | $10/month | Check Discord for deals |
+| [DALL-E 3](https://openai.com/dall-e-3) | OpenAI image generation | Credits | Available via ChatGPT Plus |
+| [Stable Diffusion](https://stability.ai) | Open-source image AI | Free/Pro | Pro version deals |
+| [Leonardo.ai](https://leonardo.ai) | AI image generation | Free/Paid | Premium 40% OFF |
+| [Playground AI](https://playgroundai.com) | AI art generation | Free/Pro | Pro discounts |
+| [Runway ML](https://runwayml.com) | AI creative tools | $15/month | 30% OFF - BLACKFRIDAY |
 | [Pictory](https://pictory.ai) | AI video creation | $39/month | 30% OFF - Auto applied |
 | [Synthesia](https://synthesia.io) | AI video generation | $30/month | 25% OFF annual plans |
 | [Descript](https://descript.com) | AI-powered video editing | $24/month | 50% OFF - FRIDAY50 |
-| [Runway ML](https://runwayml.com) | AI creative tools | $15/month | 30% OFF - BLACKFRIDAY |
-| [Midjourney](https://midjourney.com) | AI image generation | $10/month | Check Discord for deals |
-| [Notion AI](https://notion.so/product/ai) | AI in Notion workspace | $10/month | 25% OFF with annual |
-| [Otter.ai](https://otter.ai) | AI meeting notes | $16.99/month | 40% OFF Pro annual |
-| [Grammarly](https://grammarly.com) | AI writing assistant | $144/year | 40% OFF Premium |
-| [QuillBot](https://quillbot.com) | AI paraphrasing tool | $99.95/year | 50% OFF - BLACKFRIDAY50 |
-| [Wordtune](https://wordtune.com) | AI writing companion | $24.99/month | 40% OFF annual |
+| [Topaz Labs](https://topazlabs.com) | AI photo/video enhancement | $99 each | 60% OFF bundle - BF60 |
+| [Luminar Neo](https://skylum.com/luminar) | AI photo editor | $59/year | 60% OFF - BFCM60 |
+| [Canva Pro](https://canva.com) | Graphic design with AI | $119.99/year | 50% OFF - BLACKFRIDAY25 |
 | [Simplified](https://simplified.com) | AI design & content | $15/month | 50% OFF - BF50 |
-| [Frase](https://frase.io) | AI SEO content tool | $44.99/month | 30% OFF - BFCM2025 |
-| [Lavender](https://lavender.ai) | AI email assistant | $29/month | 35% OFF annual |
-| [Superhuman](https://superhuman.com) | AI email client | $30/month | Check for team deals |
+| [Remove.bg](https://remove.bg) | AI background removal | $9/month | 30% OFF annual |
+| [Clipdrop](https://clipdrop.co) | AI visual tools | $9/month | Check for deals |
+| [Lensa](https://prisma-ai.com/lensa) | AI photo editor | $3.99/month | Check App Store |
+| [Artbreeder](https://artbreeder.com) | Collaborative AI art | Free/Pro | Pro version deals |
+| [NightCafe](https://nightcafe.studio) | AI art generator | Free/Credits | Credit packs on sale |
+| [Fotor](https://fotor.com) | AI photo editor | $8.99/month | 50% OFF - BLACKFRIDAY |
+| [Pixlr](https://pixlr.com) | AI photo editing | $4.90/month | 40% OFF annual |
+
+## 🔄 AI Automation & Workflow
+
+| Name | Description | Regular Price | Discount Code & Terms |
+|------|-------------|---------------|----------------------|
+| [Zapier](https://zapier.com) | Automation platform | $29.99/month | Check for annual deals |
+| [Make (Integromat)](https://make.com) | Visual automation | $9/month | 20% OFF annual - BF20 |
+| [n8n](https://n8n.io) | Workflow automation | Free/Cloud | Cloud 30% OFF |
+| [Activepieces](https://activepieces.com) | Open-source automation | Free/Cloud | Cloud version deals |
+| [Latenode](https://latenode.com) | Low-code automation | Free/Paid | Premium 40% OFF |
+| [Pipedream](https://pipedream.com) | Serverless automation | Free/Paid | Advanced tier deals |
+| [Automate.io](https://automate.io) | App integration | $9.99/month | 30% OFF - FRIDAY30 |
+| [Integrately](https://integrately.com) | 1-click automations | $19.99/month | 40% OFF annual |
+| [Pabbly Connect](https://pabbly.com/connect) | Automation platform | $19/month | 30% OFF - BLACKFRIDAY |
+| [Workato](https://workato.com) | Enterprise automation | Varies | Contact for deals |
+| [Tray.io](https://tray.io) | Advanced automation | Varies | Enterprise pricing |
+| [Bardeen](https://bardeen.ai) | Browser automation with AI | Free/Pro | Pro 50% OFF |
+| [Axiom](https://axiom.ai) | Browser automation | $15/month | 30% OFF - BF30 |
+| [Browse AI](https://browse.ai) | Web scraping automation | $48.75/month | Check for deals |
+| [Apify](https://apify.com) | Web scraping & automation | Free/Paid | Credits on sale |
+| [Phantombuster](https://phantombuster.com) | Automation & data extraction | $59/month | 30% OFF annual |
+
+## 📊 AI Data & RAG
+
+| Name | Description | Regular Price | Discount Code & Terms |
+|------|-------------|---------------|----------------------|
+| [Pinecone](https://pinecone.io) | Vector database for AI | Free/Paid | Free tier generous |
+| [Weaviate](https://weaviate.io) | Vector search engine | Free/Cloud | Open source core |
+| [Qdrant](https://qdrant.tech) | Vector similarity search | Free/Cloud | Cloud discounts |
+| [Chroma](https://trychroma.com) | AI-native embedding database | Free | Open source |
+| [Milvus](https://milvus.io) | Vector database | Free/Cloud | Open source |
+| [LlamaIndex](https://llamaindex.ai) | Data framework for LLM apps | Free | Open source |
+| [LangChain](https://langchain.com) | Build apps with LLMs | Free/Plus | Plus tier available |
+| [Haystack](https://haystack.deepset.ai) | NLP framework | Free | Open source |
+| [Flowise](https://flowiseai.com) | Drag & drop LLM apps | Free/Cloud | Cloud tier deals |
+| [Langflow](https://langflow.org) | Visual LLM flow builder | Free | Open source |
+| [Botpress](https://botpress.com) | Chatbot builder | Free/Paid | Enterprise deals |
+| [Voiceflow](https://voiceflow.com) | Conversation design | Free/Pro | Pro 30% OFF |
+| [Typebot](https://typebot.io) | Chatbot builder | Free/Pro | Pro version deals |
+| [Chatbase](https://chatbase.co) | Custom ChatGPT for your data | $19/month | 40% OFF - BLACKFRIDAY |
+| [CustomGPT](https://customgpt.ai) | Business ChatGPT | $49/month | 30% OFF annual |
+| [SiteGPT](https://sitegpt.ai) | AI chatbot for websites | $49/month | Check for deals |
+| [Dante AI](https://dante-ai.com) | Custom AI chatbots | $29/month | 30% OFF - FRIDAY30 |
+| [Mendable](https://mendable.ai) | AI search for docs | $99/month | Startup discounts |
+
+## 🎙️ AI Voice & Audio
+
+| Name | Description | Regular Price | Discount Code & Terms |
+|------|-------------|---------------|----------------------|
+| [ElevenLabs](https://elevenlabs.io) | AI voice generation | $5/month | 30% OFF annual - BF30 |
+| [Murf AI](https://murf.ai) | AI voiceover generator | $19/month | 40% OFF annual |
+| [Descript](https://descript.com) | AI audio/video editing | $24/month | 50% OFF - FRIDAY50 |
+| [Speechify](https://speechify.com) | Text-to-speech | $139/year | 40% OFF - BLACKFRIDAY |
+| [Natural Reader](https://naturalreaders.com) | Text-to-speech software | $99.50/year | 50% OFF - BF50 |
+| [LOVO AI](https://lovo.ai) | AI voice generator | $24/month | Check for deals |
+| [Resemble AI](https://resemble.ai) | Voice cloning | $0.006/sec | Custom pricing |
+| [WellSaid Labs](https://wellsaidlabs.com) | AI voice studio | $49/month | Enterprise deals |
+| [Voice.ai](https://voice.ai) | Real-time voice changer | Free/Pro | Pro version deals |
+| [Krisp](https://krisp.ai) | AI noise cancellation | $8/month | 40% OFF annual |
+| [Cleanvoice](https://cleanvoice.ai) | AI podcast editing | $10/month | 30% OFF - FRIDAY30 |
+| [Podcastle](https://podcastle.ai) | AI podcast production | $11.99/month | Check for deals |
+| [Riverside](https://riverside.fm) | Podcast & video recording | $19/month | 30% OFF - BLACKFRIDAY |
+| [Descript Overdub](https://descript.com) | AI voice cloning | Included | See Descript pricing |
+| [Adobe Podcast](https://podcast.adobe.com) | AI audio enhancement | Free | Free with account |
+| [Audo Studio](https://audo.ai) | AI audio cleaning | $12/month | Check for deals |
+| [Whisper](https://openai.com/research/whisper) | Speech recognition | Free | Open source |
+| [AssemblyAI](https://assemblyai.com) | Speech-to-text API | Pay-per-use | Free tier available |
 
 ## 🎨 Design & Creative Tools
 
