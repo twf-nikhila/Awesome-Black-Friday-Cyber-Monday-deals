@@ -1,6 +1,3 @@
-Bạn nói đúng! Để tôi tạo file MD đầy đủ hơn với TẤT CẢ các tools từ repo gốc:
-
-```markdown
 # 🎉 Awesome Black Friday & Cyber Monday Deals 2025-2026
 
 A curated list of the best Black Friday and Cyber Monday deals for developers, designers, and entrepreneurs.
@@ -503,9 +500,14 @@ A curated list of the best Black Friday and Cyber Monday deals for developers, d
 
 ---
 
+## 📝 License
+
+This list is licensed under [CC0 1.0 Universal](LICENSE) - Public Domain Dedication.
+
+---
+
 ## ⚠️ Disclaimer
 
 - **All prices and deals are subject to change**
-- This repository **does not contain affiliate links**
 - Please **verify current deals** on the respective websites before purchasing
 - Not responsible
