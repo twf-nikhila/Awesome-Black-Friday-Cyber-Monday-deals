@@ -191,6 +191,7 @@ Add it to your website, README, or launch post:
 | [QuickSnip](https://quicksnip.com/pricing?utm_source=twf-nikhila&utm_medium=deal-list&utm_campaign=bf2026) | Screen recorder with instant share links for Mac and Windows: record your screen and send a link the moment you stop | 💸 **50% OFF** first year of Pro or Team (Pro $60 → $30/yr or $6 → $3/mo) · code `BLACKFRIDAY` | 🟢 Nov 23, 2026 - Nov 30, 2026 |
 | [AI Teleprompter](https://aiteleprompterapp.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Voice-follow teleprompter for iPhone and iPad: the script scrolls as you speak, with floating mode and one-tap recording | 💸 ♾️ **50% OFF** Lifetime ($49.99 → $24.99) and the first year of Annual ($39.99 → $19.99) · auto-applied, new subscribers | 🟢 Nov 20, 2026 - Jan 1, 2027 |
 | [Screen Charm](https://screencharm.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Mac screen recorder with auto-zoom on clicks, smooth cursor, auto captions, vertical exports and 4K export | ♾️ **38% OFF** lifetime license ($79 → ~$49; list price $149) · auto-applied | 🟢 Nov 27, 2026 - Dec 1, 2026 |
+| [Sound Contour](https://novafieldstudio.com/soundcontour/) | System-wide equalizer for Mac that shapes the sound of every app, with no audio driver to install | ♾️ **20% OFF** the one-time Pro unlock ($9.99 → $7.99, Mac App Store) · auto-applied | Nov 27, 2026 - Nov 30, 2026 |
 
 ## 🎤 Dictation, Transcription & Voice
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
