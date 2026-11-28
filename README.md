@@ -6,7 +6,7 @@
 
 Black Friday, Cyber Monday & holiday deals for developers, techies & entrepreneurs
 
-<!-- stats:start -->🔥 <b>778 deals listed</b> · Updated Nov 28, 2026<!-- stats:end -->
+<!-- stats:start -->🔥 <b>784 deals listed</b> · Updated Nov 28, 2026<!-- stats:end -->
 
 🔎 **[Browse & search all deals](https://twf-nikhila.github.io/Awesome-Black-Friday-Cyber-Monday-deals/)** · 📬 **[Subscribe to get the best deals in your inbox](https://app.vbout.com/subscribe-twf/f/63323)**
 
@@ -63,12 +63,12 @@ Add it to your website, README, or launch post:
 # Table of Contents
 
 * 🎬 [Video, Audio & Podcasting](#-video-audio--podcasting) (59) - Video editing, AI video & music, screen recording, captions, podcasts
-* 🎤 [Dictation, Transcription & Voice](#-dictation-transcription--voice) (30) - Dictation, meeting notes & call recording, transcription, text to speech, AI voices
+* 🎤 [Dictation, Transcription & Voice](#-dictation-transcription--voice) (31) - Dictation, meeting notes & call recording, transcription, text to speech, AI voices
 * 📸 [Photo, Image & Screenshot](#-photo-image--screenshot) (46) - Image editing & compression, AI images, screenshots, color tools
 * 📝 [AI Assistants & Writing](#-ai-assistants--writing) (40) - AI chat apps, writing & rewriting, knowledge assistants, resumes
 * 🔍 [SEO & AI Search Visibility](#-seo--ai-search-visibility) (28) - SEO, backlinks, rankings, getting recommended by ChatGPT & co.
-* 📣 [Marketing, Email & Lead Gen](#-marketing-email--lead-gen) (43) - Lead finding & outreach, email marketing, ads, analytics, launch directories
-* 💬 [Social Media Tools](#-social-media-tools) (19) - Scheduling, post & carousel creation, LinkedIn & X growth, social analytics
+* 📣 [Marketing, Email & Lead Gen](#-marketing-email--lead-gen) (44) - Lead finding & outreach, email marketing, ads, analytics, launch directories
+* 💬 [Social Media Tools](#-social-media-tools) (20) - Scheduling, post & carousel creation, LinkedIn & X growth, social analytics
 * 💼 [Business & Operations](#-business--operations) (46) - Customer feedback & support, e-signature, contracts, scheduling, team admin
 * 💰 [Finance, Accounting & Investing](#-finance-accounting--investing) (18) - Invoicing, bookkeeping, budgets & expenses, subscriptions, stocks & trading
 * 🧑‍💻 [Developer Tools](#%E2%80%8D-developer-tools) (61) - Git, databases, APIs, debugging, testing, deploys, servers, monitoring
@@ -77,9 +77,9 @@ Add it to your website, README, or launch post:
 * 🎨 [UI Kits, Icons & Design Assets](#-ui-kits-icons--design-assets) (32) - Tailwind/React components, Figma kits, icons, themes, animations
 * 🌐 [Website Builders, No-Code & WordPress](#-website-builders-no-code--wordpress) (21) - Site builders, no-code & vibe-coding tools, WordPress themes & plugins
 * 💻 [Mac & Desktop Utilities](#-mac--desktop-utilities) (75) - Clipboard, window & Dock managers, launchers, menu bar, displays
-* 🧹 [Disk, Files & Backup](#-disk-files--backup) (29) - Disk cleaners & analyzers, file managers & search, backup & sync
-* ✅ [Productivity, Notes & Focus](#-productivity-notes--focus) (60) - Notes, tasks, time tracking, focus & blocking, journaling, email
-* 🔐 [Security & Privacy](#-security--privacy) (33) - Pentesting, threat monitoring, encrypted email & files, privacy tools
+* 🧹 [Disk, Files & Backup](#-disk-files--backup) (30) - Disk cleaners & analyzers, file managers & search, backup & sync
+* ✅ [Productivity, Notes & Focus](#-productivity-notes--focus) (61) - Notes, tasks, time tracking, focus & blocking, journaling, email
+* 🔐 [Security & Privacy](#-security--privacy) (34) - Pentesting, threat monitoring, encrypted email & files, privacy tools
 * 📱 [Lifestyle, Health & Travel](#-lifestyle-health--travel) (41) - Fitness, nutrition, travel, home & personal apps
 * 📚 [Courses & Books](#-courses--books) (41) - Courses, books, certifications & guides
 * 📩 [Newsletters, Communities & Databases](#-newsletters-communities--databases) (8) - Paid newsletters, communities, curated databases & lists
@@ -225,7 +225,7 @@ Add it to your website, README, or launch post:
 | [Speakmac](https://www.speakmac.app/buy?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Private, offline voice dictation in any Mac app and bot-free meeting notes with on-device speech recognition | ♾️ **35% OFF** one-time Mac licences (1 Mac $29 → $18.85, 2 Macs $39 → $25.35) · code `BF2026` (auto-applied) | 🟢 Nov 26, 2026 - Dec 7, 2026 |
 | [Dictiq](https://apps.microsoft.com/detail/9P5ZNQSFS0VC?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Dictation for Windows: press a hotkey, speak, and your words are typed into the app you are in, on your own PC | 💸 ♾️ **50% OFF** one-time purchase on the Microsoft Store · no code needed | 🟢 Nov 27, 2026 - Nov 30, 2026 |
 | [VoxWrite](https://voxwrite.app/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026#pricing) | Voice-to-text extension for Chrome, Edge and Brave that turns what you say in any text field into a finished email, message, post or note | ♾️ **30% OFF** Lifetime (€39.99 → €27.99) · code `BF2026` · or 30% off the first 4 months of the managed plan · code `BF2026SAAS` | 🟢 Nov 27, 2026 - Dec 31, 2026 |
-| [VoiceLeap](https://voiceleap.ai) | Mac app for near real-time voice-to-voice translation of calls, videos and shows, with live subtitles if you want them | ♾️ **25% OFF** Standard annual ($29 → $21.75/year) and Standard Lifetime ($49 → $36.75 once) · code `HOLIDAY_26` | Nov 28, 2026 - Jan 3, 2027 |
+| [VoiceLeap](https://voiceleap.ai?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Mac app for near real-time voice-to-voice translation of calls, videos and shows, with live subtitles if you want them | ♾️ **25% OFF** Standard annual ($29 → $21.75/year) and Standard Lifetime ($49 → $36.75 once) · code `HOLIDAY_26` | 🟢 Nov 28, 2026 - Jan 3, 2027 |
 
 ## 📸 Photo, Image & Screenshot
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -399,7 +399,7 @@ Add it to your website, README, or launch post:
 | [MailSketch](https://mailsketch.com/?utm_source=twf_nikhila&utm_medium=directory&utm_campaign=bf2026) | Email builder: 1,200+ templates, pre-send checks and export to any email platform | ♾️ **Lifetime plan from $99 once** (Team $249, Business $499) · no code needed | 🟢 Nov 26, 2026 - Dec 31, 2026 |
 | [BlueChimp](https://www.blue-chimp.com/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Warm B2B lead finder · matches buyer intent signals with your LinkedIn network to find the warmest path into high-intent accounts · MCP server for ChatGPT and Claude | 💸 **50% OFF** Growth and Dealflow plans · 6 months on monthly, 1 year on annual · code `BFIntent` (Growth $699 → $349.50/mo, Dealflow $1,200 → $600/mo) | 🟢 Nov 27, 2026 - Nov 29, 2026 |
 | [MailValid](https://mailvalid.io/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Email verification, unknowns free, credits never expire | 💸 **50% OFF** first 3 months of any Plus plan or your first pay-as-you-go pack · code `BLACKFRIDAY50` | 🟢 Nov 27, 2026 - Dec 1, 2026 |
-| [refer.is](https://refer.is/pricing?utm_source=github&utm_medium=deal-list&utm_campaign=bfcm-2026&utm_content=twf) | Link shortener with QR codes and click analytics | **30% OFF** all plans · code `BF2026` | Nov 27, 2026 - Dec 1, 2026 |
+| [refer.is](https://refer.is/pricing?utm_source=github&utm_medium=deal-list&utm_campaign=bfcm-2026&utm_content=twf) | Link shortener with QR codes and click analytics | **30% OFF** all plans · code `BF2026` | 🟢 Nov 27, 2026 - Dec 1, 2026 |
 
 ## 💬 Social Media Tools
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -423,7 +423,7 @@ Add it to your website, README, or launch post:
 | [Simplified](https://app.simplified.com/billing/checkout/smp-one-business-y-v3?promo_code=BFCY2026&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | AI marketing platform for content, images, video, social scheduling, inbox and analytics, usable from Claude or ChatGPT | 💸 **50% OFF** the first year of Business yearly · code `BFCY2026` · new plans and upgrades, renews at standard price | 🟢 Nov 27, 2026 - Dec 1, 2026 |
 | [BuzzBuff](https://buzzbuff.com/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Paste any YouTube channel and get a visual report of what works on it: breakout videos, momentum, best video length and posting rhythm, from public data | **40% OFF** your first payment (Pro yearly $95 → $57, Max yearly $287 → $172.20) · code `CYBER40` | 🟢 Nov 28, 2026 - Dec 2, 2026 |
 | [1MarketingTool](https://1marketingtool.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Local-first marketing desktop app for AI campaigns, publishing to 17 networks and SEO audits | 💸 ♾️ **50% OFF** Pro one-time licence ($29 → $14.50) · code `BFDEALS50` · bundles **30% OFF** ([Complete](https://stoicsoft.com/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026), all 12 apps: $199 → $139.30) · code `BFDEALSBUNDLE30` | 🟢 Nov 19, 2026 - Nov 29, 2026 |
-| [Mash Fleet](https://mashfleet.com) | Lifetime bundle of five tools for X, LinkedIn, bookmarks, scheduling and analytics: Tweetsmash, LinkedMash, Agentmash, Schedulemash and Mashpulse | ♾️ **Lifetime bundle from $299, paid once** instead of $645/yr for the five plans · price rises every 5 buyers ($349, $399, up to $449) · no code needed | Nov 28, 2026 - Dec 1, 2026 |
+| [Mash Fleet](https://mashfleet.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Lifetime bundle of five tools for X, LinkedIn, bookmarks, scheduling and analytics: Tweetsmash, LinkedMash, Agentmash, Schedulemash and Mashpulse | ♾️ **Lifetime bundle from $299, paid once** instead of $645/yr for the five plans · price rises every 5 buyers ($349, $399, up to $449) · no code needed | 🟢 Nov 28, 2026 - Dec 1, 2026 |
 
 ## 💼 Business & Operations
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -782,7 +782,7 @@ Add it to your website, README, or launch post:
 | [PixaFind](https://pixafind.com/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026#pricing) | Search the files on your computer by describing them, with local AI that works offline on Windows, Mac and Linux · free for one folder | 💸 ♾️ **50% OFF** Lifetime ($249 → $124.50), first year of Pro yearly ($96 → $48) or first month of Pro monthly · auto-applied | 🟢 Nov 27, 2026 - Nov 30, 2026 |
 | [1MachineTool](https://1machinetool.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Finds out why your computer is slow, hot, full or draining and fixes it | 💸 ♾️ **50% OFF** Pro one-time licence ($29 → $14.50) · code `BFDEALS50` · bundles **30% OFF** ([Complete](https://stoicsoft.com/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026), all 12 apps: $199 → $139.30) · code `BFDEALSBUNDLE30` | 🟢 Nov 19, 2026 - Nov 29, 2026 |
 | [Squish](https://apps.apple.com/app/apple-store/id6826825259?pt=129674688&ct=bf-twf&mt=8&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Shrinks PDFs, scans and photos on iPhone and iPad to the exact size an upload form asks for, on the device, with no account or uploads | ♾️ **40% OFF** Squish Pro, one-time ($4.99 → $2.99; Family $8.99 → $4.99, US App Store; local prices vary) · no code needed | 🟢 Nov 26, 2026 - Dec 3, 2026 |
-| [Filerev](https://filerev.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=cyber30&utm_content=twf) | Duplicate file finder for Google Drive: finds and deletes duplicates in the cloud with no download or sync, and shows folder sizes · free plan available | **30% OFF** the first billing period of any plan, monthly or yearly (e.g. Standard yearly $96 → $67.20) · code `CYBER30` | Nov 28, 2026 - Dec 4, 2026 |
+| [Filerev](https://filerev.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=cyber30&utm_content=twf) | Duplicate file finder for Google Drive: finds and deletes duplicates in the cloud with no download or sync, and shows folder sizes · free plan available | **30% OFF** the first billing period of any plan, monthly or yearly (e.g. Standard yearly $96 → $67.20) · code `CYBER30` | 🟢 Nov 28, 2026 - Dec 4, 2026 |
 
 ## ✅ Productivity, Notes & Focus
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -847,7 +847,7 @@ Add it to your website, README, or launch post:
 | [Fridge: Lock Screen Notes](https://apps.apple.com/app/id6794317782?pt=128535281&ct=bf26-twf-awesome&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Shopping list or to-do note on your iPhone Lock Screen that you tick off without unlocking, shareable with family | ♾️ **40% OFF** Fridge Plus Lifetime, one-time ($4.99 → $2.99, US App Store; local prices vary) · no code needed | 🟢 Nov 26, 2026 - Dec 1, 2026 |
 | [Nearleaf](https://nearleaf.page?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | A note app with just one note: open it and start typing, or doodle on the page beside it, on iPhone, iPad, Android, Mac and the web | **33% OFF** the first year of Pro Yearly for new subscribers ($14.99 → $9.99, US; ₹799 → ₹499 in India) · auto-applied in the iPhone, iPad and Android apps | 🟢 Nov 27, 2026 - Nov 30, 2026 |
 | [WidgetsForNotion](https://widgetsfornotion.com/premium?ref=twf-bf&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Widgets you embed in Notion pages: a live Google or Outlook calendar, a world clock and a photo vision board | 💸 ♾️ **50% OFF** Lifetime ($19 → $9.50) · code `BLACKFRIDAY` | 🟢 Nov 25, 2026 - Nov 30, 2026 |
-| [FlowDraw](https://flowdraw.com/black-friday) | AI diagram and whiteboard tool: turn a prompt, notes, a PDF or a Word file into an editable flowchart, mind map or ER diagram | 💸 ♾️ **Up to 80% OFF** lifetime ($99 → $19 for the first 10 buyers, then the discount drops 10% per stage) · no code needed | Nov 27, 2026 - Dec 8, 2026 |
+| [FlowDraw](https://flowdraw.com/black-friday?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | AI diagram and whiteboard tool: turn a prompt, notes, a PDF or a Word file into an editable flowchart, mind map or ER diagram | 💸 ♾️ **Up to 80% OFF** lifetime ($99 → $19 for the first 10 buyers, then the discount drops 10% per stage) · no code needed | 🟢 Nov 27, 2026 - Dec 8, 2026 |
 
 ## 🔐 Security & Privacy
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -885,7 +885,7 @@ Add it to your website, README, or launch post:
 | [OSINTverse](https://osintverse.com/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | OSINT investigation platform for security teams: search emails, usernames, domains, IPs and more across 17 sources, with cases, a team graph, an API and an MCP server | **10% OFF** any credit top-up · code `BLACKFRIDAY10` | 🟢 Nov 27, 2026 - Nov 30, 2026 |
 | [PureVPN](https://identity.purevpn.com/bfcm?utm_source=creatoros&utm_medium=github&utm_campaign=creatoros_bfcm&utm_content=twf) | VPN for Windows, Mac, iPhone, Android and Linux on 10 devices, with a tracker blocker, password manager, data broker removal and dark web monitoring in the Black Friday plan | 💸 **92% OFF** the 1-year plan ($19.95 for the first year) · no code needed · 31-day money-back guarantee | 🟢 Nov 27, 2026 - Nov 30, 2026 |
 | [August Cyber](https://august.so?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Open-source Rust security CLI (Apache-2.0) and isolated cloud sandboxes locked strictly to domains you verify (API, GraphQL, and MCP testing) | **24 free cloud sandbox hours** (Small & Default VMs, auto-applied, no credit card) · Apache-2.0 CLI free forever | 🟢 Nov 28, 2026 - Dec 1, 2026 |
-| [AdverseMonitor](https://adversemonitor.com/black-friday?utm_source=github&utm_medium=referral&utm_campaign=bfcm2026&utm_content=twf-nikhila) | Alerts security teams when ransomware leak sites or Telegram posts mention a domain they monitor, with white-label client reports for MSSPs | 💸 **40% to 60% OFF** the first year for new annual subscribers (Analyst $390 → $234, MSSP Pro $3,490 → $1,396; renews at regular price) · auto-applied | Nov 17, 2026 - Jan 1, 2027 |
+| [AdverseMonitor](https://adversemonitor.com/black-friday?utm_source=github&utm_medium=referral&utm_campaign=bfcm2026&utm_content=twf-nikhila) | Alerts security teams when ransomware leak sites or Telegram posts mention a domain they monitor, with white-label client reports for MSSPs | 💸 **40% to 60% OFF** the first year for new annual subscribers (Analyst $390 → $234, MSSP Pro $3,490 → $1,396; renews at regular price) · auto-applied | 🟢 Nov 17, 2026 - Jan 1, 2027 |
 
 ## 📱 Lifestyle, Health & Travel
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
