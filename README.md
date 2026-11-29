@@ -498,6 +498,7 @@ Add it to your website, README, or launch post:
 | [Galore](https://trygalore.com/black-friday?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Social investing app on the web: turn a belief or any post into stock ideas, test them on past prices and follow the public trades of creators and investors · paper trading only for now, not investment advice | **20% OFF** membership when it opens ($89.99 → $71.99/yr, $11.99 → $9.59/mo) · code `BLACKFRIDAY` · plus free access to the entire platform now | 🟢 Nov 28, 2026 - Dec 1, 2026 |
 | [SubManager](https://submanager.app?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Track subscriptions across iOS, macOS and visionOS and never miss a renewal. | 💸 ♾️ **50% OFF** SubManager+ Lifetime | 🟢 Nov 27, 2026 - Nov 30, 2026 |
 | [Small-Business Income & Expense Workbook](https://firstmoverprojects.gumroad.com/l/qzkgfo/CYBER26) | Income and expense workbook with a 2026 contractor-payment log and a flag at the $2,000 line | **25% OFF** · code `CYBER26` | Nov 28, 2026 - Nov 30, 2026 |
+| [Drops Bot](https://dropstab.com/products/drops-bot/subscription) | Telegram bot for crypto price, token unlock and wallet alerts, with Polymarket whale tracking | **40% OFF** yearly plans compared with paying monthly (Advanced $348 → $209/year) · auto-applied | Nov 28, 2026 - Dec 3, 2026 |
 
 ## 🧑‍💻 Developer Tools
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
