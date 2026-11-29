@@ -760,6 +760,7 @@ Add it to your website, README, or launch post:
 | [Exhibit](https://chatexhibit.me?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Native macOS app that exports iMessage, WhatsApp, Signal and more to one court-ready PDF | ♾️ **30% OFF** one-time (Personal $19.99 → $13.99, Firm $59 → $41.30) · code `EXHIBITBF30` | 🟢 Nov 27, 2026 - Dec 1, 2026 |
 | [Command Reopen](https://commandreopen.com/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Makes native Cmd+Tab bring back minimized windows or open a new window when apps have none | 💸 ♾️ **50% OFF** Lifetime in-app purchase ($9.99 → $4.99 USD) · Apple code `BF2026` in ten selected Mac App Store regions | 🟢 Nov 27, 2026 - Nov 30, 2026 |
 | [Zhenzhu](https://zhenzhu.app/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026#pricing) | Offline Chinese & Japanese pop-up dictionary, Apple Vision screen OCR, and one-click Anki sentence mining for macOS | 💸 ♾️ **69% OFF** Pro lifetime ($29 → $9, covers 3 Macs & all future updates) · code `BF2026` (auto-applied via /buy) | 🟢 Nov 22, 2026 - Dec 1, 2026 |
+| [CineNotch](https://cinenotch.cam/?ref=twf-nikhila-bf) | Native macOS app that docks Picture in Picture into your MacBook's notch so the video isn't over your work · 72-hour free trial | ♾️ **30% OFF** the one-time license ($14.99 → $10.49) · code `BLACKFRIDAY30` | Nov 29, 2026 - Nov 30, 2026 |
 
 ## 🧹 Disk, Files & Backup
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
