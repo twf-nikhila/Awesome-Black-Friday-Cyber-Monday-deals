@@ -6,7 +6,7 @@
 
 Black Friday, Cyber Monday & holiday deals for developers, techies & entrepreneurs
 
-<!-- stats:start -->🔥 <b>784 deals listed</b> · Updated Nov 28, 2026<!-- stats:end -->
+<!-- stats:start -->🔥 <b>796 deals listed</b> · Updated Nov 29, 2026<!-- stats:end -->
 
 🔎 **[Browse & search all deals](https://twf-nikhila.github.io/Awesome-Black-Friday-Cyber-Monday-deals/)** · 📬 **[Subscribe to get the best deals in your inbox](https://app.vbout.com/subscribe-twf/f/63323)**
 
@@ -62,28 +62,28 @@ Add it to your website, README, or launch post:
 
 # Table of Contents
 
-* 🎬 [Video, Audio & Podcasting](#-video-audio--podcasting) (59) - Video editing, AI video & music, screen recording, captions, podcasts
+* 🎬 [Video, Audio & Podcasting](#-video-audio--podcasting) (60) - Video editing, AI video & music, screen recording, captions, podcasts
 * 🎤 [Dictation, Transcription & Voice](#-dictation-transcription--voice) (31) - Dictation, meeting notes & call recording, transcription, text to speech, AI voices
-* 📸 [Photo, Image & Screenshot](#-photo-image--screenshot) (46) - Image editing & compression, AI images, screenshots, color tools
+* 📸 [Photo, Image & Screenshot](#-photo-image--screenshot) (50) - Image editing & compression, AI images, screenshots, color tools
 * 📝 [AI Assistants & Writing](#-ai-assistants--writing) (40) - AI chat apps, writing & rewriting, knowledge assistants, resumes
 * 🔍 [SEO & AI Search Visibility](#-seo--ai-search-visibility) (28) - SEO, backlinks, rankings, getting recommended by ChatGPT & co.
 * 📣 [Marketing, Email & Lead Gen](#-marketing-email--lead-gen) (44) - Lead finding & outreach, email marketing, ads, analytics, launch directories
 * 💬 [Social Media Tools](#-social-media-tools) (20) - Scheduling, post & carousel creation, LinkedIn & X growth, social analytics
-* 💼 [Business & Operations](#-business--operations) (46) - Customer feedback & support, e-signature, contracts, scheduling, team admin
-* 💰 [Finance, Accounting & Investing](#-finance-accounting--investing) (18) - Invoicing, bookkeeping, budgets & expenses, subscriptions, stocks & trading
-* 🧑‍💻 [Developer Tools](#%E2%80%8D-developer-tools) (61) - Git, databases, APIs, debugging, testing, deploys, servers, monitoring
+* 💼 [Business & Operations](#-business--operations) (47) - Customer feedback & support, e-signature, contracts, scheduling, team admin
+* 💰 [Finance, Accounting & Investing](#-finance-accounting--investing) (20) - Invoicing, bookkeeping, budgets & expenses, subscriptions, stocks & trading
+* 🧑‍💻 [Developer Tools](#%E2%80%8D-developer-tools) (62) - Git, databases, APIs, debugging, testing, deploys, servers, monitoring
 * 🤖 [AI Coding Agents & MCP Tools](#-ai-coding-agents--mcp-tools) (20) - Coding agents, agent skills & workbenches, MCP servers, prompt testing
 * 🧱 [Boilerplates & Starter Kits](#-boilerplates--starter-kits) (20) - Code templates & components to ship a SaaS or app faster
 * 🎨 [UI Kits, Icons & Design Assets](#-ui-kits-icons--design-assets) (32) - Tailwind/React components, Figma kits, icons, themes, animations
 * 🌐 [Website Builders, No-Code & WordPress](#-website-builders-no-code--wordpress) (21) - Site builders, no-code & vibe-coding tools, WordPress themes & plugins
 * 💻 [Mac & Desktop Utilities](#-mac--desktop-utilities) (75) - Clipboard, window & Dock managers, launchers, menu bar, displays
-* 🧹 [Disk, Files & Backup](#-disk-files--backup) (30) - Disk cleaners & analyzers, file managers & search, backup & sync
-* ✅ [Productivity, Notes & Focus](#-productivity-notes--focus) (61) - Notes, tasks, time tracking, focus & blocking, journaling, email
+* 🧹 [Disk, Files & Backup](#-disk-files--backup) (31) - Disk cleaners & analyzers, file managers & search, backup & sync
+* ✅ [Productivity, Notes & Focus](#-productivity-notes--focus) (62) - Notes, tasks, time tracking, focus & blocking, journaling, email
 * 🔐 [Security & Privacy](#-security--privacy) (34) - Pentesting, threat monitoring, encrypted email & files, privacy tools
 * 📱 [Lifestyle, Health & Travel](#-lifestyle-health--travel) (41) - Fitness, nutrition, travel, home & personal apps
 * 📚 [Courses & Books](#-courses--books) (41) - Courses, books, certifications & guides
 * 📩 [Newsletters, Communities & Databases](#-newsletters-communities--databases) (8) - Paid newsletters, communities, curated databases & lists
-* 🎁 [Free Stuff](#-free-stuff) (8) - Free credits, free plans, giveaways
+* 🎁 [Free Stuff](#-free-stuff) (9) - Free credits, free plans, giveaways
 * 🔖 [Other places to list Black Friday Deals](#-other-places-to-list-black-friday-deals) - More lists and trackers to submit your deal to
 
 **Legend:** 💸 50% OFF or more · ♾️ Lifetime / buy-once deal · 🟢 Live now · ⏳ Not started yet · ~~Dates~~ Ended
@@ -191,7 +191,7 @@ Add it to your website, README, or launch post:
 | [QuickSnip](https://quicksnip.com/pricing?utm_source=twf-nikhila&utm_medium=deal-list&utm_campaign=bf2026) | Screen recorder with instant share links for Mac and Windows: record your screen and send a link the moment you stop | 💸 **50% OFF** first year of Pro or Team (Pro $60 → $30/yr or $6 → $3/mo) · code `BLACKFRIDAY` | 🟢 Nov 23, 2026 - Nov 30, 2026 |
 | [AI Teleprompter](https://aiteleprompterapp.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Voice-follow teleprompter for iPhone and iPad: the script scrolls as you speak, with floating mode and one-tap recording | 💸 ♾️ **50% OFF** Lifetime ($49.99 → $24.99) and the first year of Annual ($39.99 → $19.99) · auto-applied, new subscribers | 🟢 Nov 20, 2026 - Jan 1, 2027 |
 | [Screen Charm](https://screencharm.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Mac screen recorder with auto-zoom on clicks, smooth cursor, auto captions, vertical exports and 4K export | ♾️ **38% OFF** lifetime license ($79 → ~$49; list price $149) · auto-applied | 🟢 Nov 27, 2026 - Dec 1, 2026 |
-| [Sound Contour](https://novafieldstudio.com/soundcontour/) | System-wide equalizer for Mac that shapes the sound of every app, with no audio driver to install | ♾️ **20% OFF** the one-time Pro unlock ($9.99 → $7.99, Mac App Store) · auto-applied | Nov 27, 2026 - Nov 30, 2026 |
+| [Sound Contour](https://novafieldstudio.com/soundcontour/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | System-wide equalizer for Mac that shapes the sound of every app, with no audio driver to install | ♾️ **20% OFF** the one-time Pro unlock ($9.99 → $7.99, Mac App Store) · auto-applied | 🟢 Nov 27, 2026 - Nov 30, 2026 |
 
 ## 🎤 Dictation, Transcription & Voice
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -277,10 +277,10 @@ Add it to your website, README, or launch post:
 | [ImageTiny](https://apps.apple.com/us/app/imagetiny-compress-photo-size/id6755773326?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Compress and resize batches of photos on iPhone and iPad before sharing or uploading | ♾️ **25% OFF** Pro Lifetime ($19.99 → $14.99, US price) · no code needed | 🟢 Nov 27, 2026 - Nov 28, 2026 |
 | [ProPixel](https://propixel.app?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Mac app that resizes, converts and optimises images for websites, shops and social media, with processing kept on your Mac | 💸 ♾️ **70% OFF** one-time (€19.99 → €5.95) · auto-applied | 🟢 Nov 26, 2026 - Dec 4, 2026 |
 | [SILVER: Black & White Camera](https://apps.apple.com/app/id6813106996?pt=128535281&ct=bf26-twf-awesome&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Black-and-white film camera for iPhone and iPad with six free films and a private photo journal, no account or subscription | ♾️ **40% OFF** SILVER Pro, one-time ($4.99 → $2.99, US App Store; local prices vary) · no code needed | 🟢 Nov 26, 2026 - Dec 1, 2026 |
-| [Heretic Lazy Shot](https://giglabo.com/heretic/applications/heretic-lazy-shot?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026#pricing) | Local screenshot tool for macOS and Windows with one-keystroke annotation, beautify, and a built-in MCP server so AI agents can drive it | ♾️ **30% OFF** every lifetime license (1 device €14.99 → €10.49, 3 devices €29.99 → €20.99, excl. VAT) · code `BF2026` | Nov 28, 2026 - Dec 31, 2026 |
-| [Atzuno: Photo & Video Cleaner for Mac](https://www.atzuno.com/go/gh-1128-bf-twf/mac-photo-cleaner/) | Finds duplicate photos in folders, Photos, Lightroom Classic and Capture One and deletes them safely | 💸 ♾️ **50% OFF** pay once ($14.99 → $7.49) · code `BF50` (applied by the Buy button); Mac App Store half price, no code | Nov 25, 2026 - Dec 6, 2026 |
-| [Atzuno: Photo & Video Cleaner](https://www.atzuno.com/go/gh-1128-bf-twf/phone/) | Frees iPhone storage safely: duplicates, blurry photos, old screenshots and big videos, with the space each clean-up frees shown first | 💸 ♾️ **50% OFF** one-time unlock (€15.99 → €7.99) · auto-applied in the app | Nov 25, 2026 - Dec 6, 2026 |
-| [AI Architectures](https://ai-architectures.com/pricing?utm_source=awesome-black-friday-deals&utm_medium=listing&utm_campaign=bf2026) | AI floor plans, CAD drawings (DXF, DWG, PDF), renders from sketches and virtual staging, in the browser | **Starter yearly for $149** (35% less than 12 months at $19; yearly billing normally saves about 25%) · no code needed | Nov 24, 2026 - Dec 1, 2026 |
+| [Heretic Lazy Shot](https://giglabo.com/heretic/applications/heretic-lazy-shot?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026#pricing) | Local screenshot tool for macOS and Windows with one-keystroke annotation, beautify, and a built-in MCP server so AI agents can drive it | ♾️ **30% OFF** every lifetime license (1 device €14.99 → €10.49, 3 devices €29.99 → €20.99, excl. VAT) · code `BF2026` | 🟢 Nov 28, 2026 - Dec 31, 2026 |
+| [Atzuno: Photo & Video Cleaner for Mac](https://www.atzuno.com/go/gh-1128-bf-twf/mac-photo-cleaner/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Finds duplicate photos in folders, Photos, Lightroom Classic and Capture One and deletes them safely | 💸 ♾️ **50% OFF** pay once ($14.99 → $7.49) · code `BF50` (applied by the Buy button); Mac App Store half price, no code | 🟢 Nov 25, 2026 - Dec 6, 2026 |
+| [Atzuno: Photo & Video Cleaner](https://www.atzuno.com/go/gh-1128-bf-twf/phone/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Frees iPhone storage safely: duplicates, blurry photos, old screenshots and big videos, with the space each clean-up frees shown first | 💸 ♾️ **50% OFF** one-time unlock (€15.99 → €7.99) · auto-applied in the app | 🟢 Nov 25, 2026 - Dec 6, 2026 |
+| [AI Architectures](https://ai-architectures.com/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bf2026) | AI floor plans, CAD drawings (DXF, DWG, PDF), renders from sketches and virtual staging, in the browser | **Starter yearly for $149** (35% less than 12 months at $19; yearly billing normally saves about 25%) · no code needed | 🟢 Nov 24, 2026 - Dec 1, 2026 |
 
 ## 📝 AI Assistants & Writing
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -479,7 +479,7 @@ Add it to your website, README, or launch post:
 | [Exit Loop](https://www.exitloop.app/black-friday?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Cancel flows and failed-payment recovery for SaaS companies that bill with Stripe | 💸 **50% OFF** first year of the yearly plan ($149 → $74.50) · code `BLACKFRIDAY50` | 🟢 Nov 26, 2026 - Dec 1, 2026 |
 | [FlowLister](https://flowlister.com/black-friday/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | AI eBay listing tool for resellers: photo to title, item specifics and price from sold comps, then publish, with crosslisting to Poshmark and Mercari | A full year at **25% less than monthly billing** (Starter $239.88 → $179.99, Pro $599.88 → $449.99) · crosslisting free for 12 months · no code needed | 🟢 Nov 27, 2026 - Dec 1, 2026 |
 | [ScopeForge Studio](https://tolga571.github.io/black-friday-2026.html?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Offline freelance software quote estimator and statement-of-work generator, with risk multipliers, scope guardrails and PDF and Excel export | 💸 ♾️ **60% OFF** for the first 10 buyers ($4 → $1.60) · code `FIRST10` · then 40% off ($2.40) · code `SCOPE40` | 🟢 Nov 27, 2026 - Dec 1, 2026 |
-| [Unedited Photo Checklist for Etsy Sellers](https://firstmoverprojects.gumroad.com/l/lnfgc/CYBER26) | Real-photo listing audit kit: check each listing against Etsy's unedited-photo rule (not affiliated with Etsy) | **25% OFF** · code `CYBER26` | Nov 28, 2026 - Nov 30, 2026 |
+| [Unedited Photo Checklist for Etsy Sellers](https://firstmoverprojects.gumroad.com/l/lnfgc/CYBER26?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Real-photo listing audit kit: check each listing against Etsy's unedited-photo rule (not affiliated with Etsy) | **25% OFF** · code `CYBER26` | 🟢 Nov 28, 2026 - Nov 30, 2026 |
 
 ## 💰 Finance, Accounting & Investing
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -502,8 +502,8 @@ Add it to your website, README, or launch post:
 | [Par](https://par.sawirstudio.com/black-friday-2026/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | RPN financial calculator for iPhone and iPad: TVM, loans, amortization, NPV, IRR, bonds and statistics, with the stack always in sight | 💸 ♾️ **60% OFF** one-time purchase ($4.99 → $1.99) · no code needed | 🟢 Nov 26, 2026 - Nov 30, 2026 |
 | [Galore](https://trygalore.com/black-friday?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Social investing app on the web: turn a belief or any post into stock ideas, test them on past prices and follow the public trades of creators and investors · paper trading only for now, not investment advice | **20% OFF** membership when it opens ($89.99 → $71.99/yr, $11.99 → $9.59/mo) · code `BLACKFRIDAY` · plus free access to the entire platform now | 🟢 Nov 28, 2026 - Dec 1, 2026 |
 | [SubManager](https://submanager.app?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Track subscriptions across iOS, macOS and visionOS and never miss a renewal. | 💸 ♾️ **50% OFF** SubManager+ Lifetime | 🟢 Nov 27, 2026 - Nov 30, 2026 |
-| [Small-Business Income & Expense Workbook](https://firstmoverprojects.gumroad.com/l/qzkgfo/CYBER26) | Income and expense workbook with a 2026 contractor-payment log and a flag at the $2,000 line | **25% OFF** · code `CYBER26` | Nov 28, 2026 - Nov 30, 2026 |
-| [Drops Bot](https://dropstab.com/products/drops-bot/subscription) | Telegram bot for crypto price, token unlock and wallet alerts, with Polymarket whale tracking | **40% OFF** yearly plans compared with paying monthly (Advanced $348 → $209/year) · auto-applied | Nov 28, 2026 - Dec 3, 2026 |
+| [Small-Business Income & Expense Workbook](https://firstmoverprojects.gumroad.com/l/qzkgfo/CYBER26?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Income and expense workbook with a 2026 contractor-payment log and a flag at the $2,000 line | **25% OFF** · code `CYBER26` | 🟢 Nov 28, 2026 - Nov 30, 2026 |
+| [Drops Bot](https://dropstab.com/products/drops-bot/subscription?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Telegram bot for crypto price, token unlock and wallet alerts, with Polymarket whale tracking | **40% OFF** yearly plans compared with paying monthly (Advanced $348 → $209/year) · auto-applied | 🟢 Nov 28, 2026 - Dec 3, 2026 |
 
 ## 🧑‍💻 Developer Tools
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -569,7 +569,7 @@ Add it to your website, README, or launch post:
 | [Beam](https://www.beam.cloud/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Serverless GPUs, sandboxes and VMs for AI apps and agents, billed by usage | **2x credits**: credit purchases matched 1:1, up to $100 free (buy $20, get $20) · auto-applied · new and existing accounts | 🟢 Nov 27, 2026 - Nov 30, 2026 |
 | [Context.dev](https://www.context.dev/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Web search, scraping and crawling APIs for AI agents and applications | **30% OFF** new purchases of paid plans for **1 year** · auto-applied, no code needed | 🟢 Nov 27, 2026 - Dec 1, 2026 |
 | [Staxa](https://staxa.dev/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026#pricing) | Hosting for SaaS with an isolated app, database, subdomain and SSL per customer, provisioned from a dashboard or one API call | 💸 **50% OFF** the first 3 months of Starter ($49 → $24.50/mo) or Growth ($199 → $99.50/mo) · code `STAXABF50` · monthly billing, new subscriptions, first 100 customers | 🟢 Nov 27, 2026 - Nov 30, 2026 |
-| [OpenLLM](https://openllm.sh/pricing) | Connect your AI subscriptions, local models and API keys once and use them in any app on any machine | 💸 **50% OFF** OpenLLM Pro for the first 2 months ($30 → $15/mo) · auto-applied · new and free accounts | Nov 27, 2026 - Dec 4, 2026 |
+| [OpenLLM](https://openllm.sh/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Connect your AI subscriptions, local models and API keys once and use them in any app on any machine | 💸 **50% OFF** OpenLLM Pro for the first 2 months ($30 → $15/mo) · auto-applied · new and free accounts | 🟢 Nov 27, 2026 - Dec 4, 2026 |
 
 ## 🤖 AI Coding Agents & MCP Tools
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -792,7 +792,7 @@ Add it to your website, README, or launch post:
 | [1MachineTool](https://1machinetool.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Finds out why your computer is slow, hot, full or draining and fixes it | 💸 ♾️ **50% OFF** Pro one-time licence ($29 → $14.50) · code `BFDEALS50` · bundles **30% OFF** ([Complete](https://stoicsoft.com/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026), all 12 apps: $199 → $139.30) · code `BFDEALSBUNDLE30` | 🟢 Nov 19, 2026 - Nov 29, 2026 |
 | [Squish](https://apps.apple.com/app/apple-store/id6826825259?pt=129674688&ct=bf-twf&mt=8&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Shrinks PDFs, scans and photos on iPhone and iPad to the exact size an upload form asks for, on the device, with no account or uploads | ♾️ **40% OFF** Squish Pro, one-time ($4.99 → $2.99; Family $8.99 → $4.99, US App Store; local prices vary) · no code needed | 🟢 Nov 26, 2026 - Dec 3, 2026 |
 | [Filerev](https://filerev.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=cyber30&utm_content=twf) | Duplicate file finder for Google Drive: finds and deletes duplicates in the cloud with no download or sync, and shows folder sizes · free plan available | **30% OFF** the first billing period of any plan, monthly or yearly (e.g. Standard yearly $96 → $67.20) · code `CYBER30` | 🟢 Nov 28, 2026 - Dec 4, 2026 |
-| [Atzuno Safe Data Cleaner](https://www.atzuno.com/go/gh-1128-bf-twf/safe-data-cleaner/) | Mac cleaner that rates every item Safe, Review, Backup recommended or Protected and deletes nothing until you approve it | 💸 ♾️ **50% OFF** one-time licence ($24.99 → $12.49) · code `BF50` (applied by the Buy button) | Nov 25, 2026 - Dec 6, 2026 |
+| [Atzuno Safe Data Cleaner](https://www.atzuno.com/go/gh-1128-bf-twf/safe-data-cleaner/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Mac cleaner that rates every item Safe, Review, Backup recommended or Protected and deletes nothing until you approve it | 💸 ♾️ **50% OFF** one-time licence ($24.99 → $12.49) · code `BF50` (applied by the Buy button) | 🟢 Nov 25, 2026 - Dec 6, 2026 |
 
 ## ✅ Productivity, Notes & Focus
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -858,7 +858,7 @@ Add it to your website, README, or launch post:
 | [Nearleaf](https://nearleaf.page?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | A note app with just one note: open it and start typing, or doodle on the page beside it, on iPhone, iPad, Android, Mac and the web | **33% OFF** the first year of Pro Yearly for new subscribers ($14.99 → $9.99, US; ₹799 → ₹499 in India) · auto-applied in the iPhone, iPad and Android apps | 🟢 Nov 27, 2026 - Nov 30, 2026 |
 | [WidgetsForNotion](https://widgetsfornotion.com/premium?ref=twf-bf&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Widgets you embed in Notion pages: a live Google or Outlook calendar, a world clock and a photo vision board | 💸 ♾️ **50% OFF** Lifetime ($19 → $9.50) · code `BLACKFRIDAY` | 🟢 Nov 25, 2026 - Nov 30, 2026 |
 | [FlowDraw](https://flowdraw.com/black-friday?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | AI diagram and whiteboard tool: turn a prompt, notes, a PDF or a Word file into an editable flowchart, mind map or ER diagram | 💸 ♾️ **Up to 80% OFF** lifetime ($99 → $19 for the first 10 buyers, then the discount drops 10% per stage) · no code needed | 🟢 Nov 27, 2026 - Dec 8, 2026 |
-| [Coffee](https://coffeetext.app) | Native Markdown notes app for Mac, iPhone and iPad that keeps plain .md files in your own folder and answers sums beside the line | **30% OFF** the first payment (first month $4 → $2.80, first year $35 → $24.50, two-year licence $95 → $66.50) · auto-applied, no code | Nov 24, 2026 - Dec 8, 2026 |
+| [Coffee](https://coffeetext.app?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Native Markdown notes app for Mac, iPhone and iPad that keeps plain .md files in your own folder and answers sums beside the line | **30% OFF** the first payment (first month $4 → $2.80, first year $35 → $24.50, two-year licence $95 → $66.50) · auto-applied, no code | 🟢 Nov 24, 2026 - Dec 8, 2026 |
 
 ## 🔐 Security & Privacy
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -1011,7 +1011,7 @@ Add it to your website, README, or launch post:
 | [Heart: Locket & Couple Widget](https://apps.apple.com/app/heart-locket-couple-widget/id6452191888?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | iPhone widget for one special person: shows their photo and opens your conversation in your messaging app with one tap | ♾️ **FREE** for iPhone | 🟢 Oct 26, 2026 - Dec 31, 2026 |
 | [Nocala](https://apps.apple.com/app/apple-store/id6804729183?pt=118835098&ct=Nocala:%20Black%20Friday%202026&mt=8&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | iOS app that turns your wake-up time into a calm evening plan, private and local with no account | ♾️ **FREE** lifetime unlock (normally $39.99) · claim on the in-app paywall, no code needed | 🟢 Nov 25, 2026 - Dec 6, 2026 |
 | [OneFocus](https://press.oneapps.studio/black-friday-2026/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Native Mac, iPhone and iPad app that starts a focus session and shows your focus history | ♾️ **FREE** lifetime upgrade (normally $9.99) · choose OneFocus Pro Lifetime in the app, no code needed · not available in mainland China | 🟢 Nov 27, 2026 - Nov 30, 2026 |
-| [Cameleon Skins For Safari](https://caddora.ie/go/gh-1128-bf-twf/cameleon/) | Safari extension for Mac that recolours any website with one of six skins, four dark and two light | **FREE** on the Mac App Store (regular $2.99) · no code needed | Nov 25, 2026 - Dec 6, 2026 |
+| [Cameleon Skins For Safari](https://caddora.ie/go/gh-1128-bf-twf/cameleon/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Safari extension for Mac that recolours any website with one of six skins, four dark and two light | **FREE** on the Mac App Store (regular $2.99) · no code needed | 🟢 Nov 25, 2026 - Dec 6, 2026 |
 
 # 📅 Previous years
 
