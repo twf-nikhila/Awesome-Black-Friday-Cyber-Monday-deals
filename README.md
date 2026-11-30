@@ -506,6 +506,7 @@ Add it to your website, README, or launch post:
 | [SubManager](https://submanager.app?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Track subscriptions across iOS, macOS and visionOS and never miss a renewal. | 💸 ♾️ **50% OFF** SubManager+ Lifetime | 🟢 Nov 27, 2026 - Nov 30, 2026 |
 | [Small-Business Income & Expense Workbook](https://firstmoverprojects.gumroad.com/l/qzkgfo/CYBER26?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Income and expense workbook with a 2026 contractor-payment log and a flag at the $2,000 line | **25% OFF** · code `CYBER26` | 🟢 Nov 28, 2026 - Nov 30, 2026 |
 | [Drops Bot](https://dropstab.com/products/drops-bot/subscription?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Telegram bot for crypto price, token unlock and wallet alerts, with Polymarket whale tracking | **40% OFF** yearly plans compared with paying monthly (Advanced $348 → $209/year) · auto-applied | 🟢 Nov 28, 2026 - Dec 3, 2026 |
+| [NexaPilot](https://nexapilot.xyz/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Accounts-receivable and payment reminder tool with Xero and QuickBooks Online sync | **40% OFF** all monthly and yearly plans (Starter $19 → $11.40/mo) · code `CYBER40` | Nov 29, 2026 - Dec 7, 2026 |
 
 ## 🧑‍💻 Developer Tools
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
