@@ -6,7 +6,7 @@
 
 Black Friday, Cyber Monday & holiday deals for developers, techies & entrepreneurs
 
-<!-- stats:start -->🔥 <b>799 deals listed</b> · Updated Nov 29, 2026<!-- stats:end -->
+<!-- stats:start -->🔥 <b>803 deals listed</b> · Updated Nov 30, 2026<!-- stats:end -->
 
 🔎 **[Browse & search all deals](https://twf-nikhila.github.io/Awesome-Black-Friday-Cyber-Monday-deals/)** · 📬 **[Subscribe to get the best deals in your inbox](https://app.vbout.com/subscribe-twf/f/63323)**
 
@@ -65,22 +65,22 @@ Add it to your website, README, or launch post:
 * 🎬 [Video, Audio & Podcasting](#-video-audio--podcasting) (60) - Video editing, AI video & music, screen recording, captions, podcasts
 * 🎤 [Dictation, Transcription & Voice](#-dictation-transcription--voice) (31) - Dictation, meeting notes & call recording, transcription, text to speech, AI voices
 * 📸 [Photo, Image & Screenshot](#-photo-image--screenshot) (51) - Image editing & compression, AI images, screenshots, color tools
-* 📝 [AI Assistants & Writing](#-ai-assistants--writing) (40) - AI chat apps, writing & rewriting, knowledge assistants, resumes
+* 📝 [AI Assistants & Writing](#-ai-assistants--writing) (41) - AI chat apps, writing & rewriting, knowledge assistants, resumes
 * 🔍 [SEO & AI Search Visibility](#-seo--ai-search-visibility) (28) - SEO, backlinks, rankings, getting recommended by ChatGPT & co.
 * 📣 [Marketing, Email & Lead Gen](#-marketing-email--lead-gen) (44) - Lead finding & outreach, email marketing, ads, analytics, launch directories
 * 💬 [Social Media Tools](#-social-media-tools) (20) - Scheduling, post & carousel creation, LinkedIn & X growth, social analytics
 * 💼 [Business & Operations](#-business--operations) (47) - Customer feedback & support, e-signature, contracts, scheduling, team admin
-* 💰 [Finance, Accounting & Investing](#-finance-accounting--investing) (20) - Invoicing, bookkeeping, budgets & expenses, subscriptions, stocks & trading
+* 💰 [Finance, Accounting & Investing](#-finance-accounting--investing) (21) - Invoicing, bookkeeping, budgets & expenses, subscriptions, stocks & trading
 * 🧑‍💻 [Developer Tools](#%E2%80%8D-developer-tools) (63) - Git, databases, APIs, debugging, testing, deploys, servers, monitoring
 * 🤖 [AI Coding Agents & MCP Tools](#-ai-coding-agents--mcp-tools) (20) - Coding agents, agent skills & workbenches, MCP servers, prompt testing
 * 🧱 [Boilerplates & Starter Kits](#-boilerplates--starter-kits) (20) - Code templates & components to ship a SaaS or app faster
 * 🎨 [UI Kits, Icons & Design Assets](#-ui-kits-icons--design-assets) (32) - Tailwind/React components, Figma kits, icons, themes, animations
 * 🌐 [Website Builders, No-Code & WordPress](#-website-builders-no-code--wordpress) (21) - Site builders, no-code & vibe-coding tools, WordPress themes & plugins
-* 💻 [Mac & Desktop Utilities](#-mac--desktop-utilities) (76) - Clipboard, window & Dock managers, launchers, menu bar, displays
+* 💻 [Mac & Desktop Utilities](#-mac--desktop-utilities) (77) - Clipboard, window & Dock managers, launchers, menu bar, displays
 * 🧹 [Disk, Files & Backup](#-disk-files--backup) (31) - Disk cleaners & analyzers, file managers & search, backup & sync
 * ✅ [Productivity, Notes & Focus](#-productivity-notes--focus) (62) - Notes, tasks, time tracking, focus & blocking, journaling, email
 * 🔐 [Security & Privacy](#-security--privacy) (34) - Pentesting, threat monitoring, encrypted email & files, privacy tools
-* 📱 [Lifestyle, Health & Travel](#-lifestyle-health--travel) (41) - Fitness, nutrition, travel, home & personal apps
+* 📱 [Lifestyle, Health & Travel](#-lifestyle-health--travel) (42) - Fitness, nutrition, travel, home & personal apps
 * 📚 [Courses & Books](#-courses--books) (41) - Courses, books, certifications & guides
 * 📩 [Newsletters, Communities & Databases](#-newsletters-communities--databases) (8) - Paid newsletters, communities, curated databases & lists
 * 🎁 [Free Stuff](#-free-stuff) (9) - Free credits, free plans, giveaways
@@ -326,7 +326,7 @@ Add it to your website, README, or launch post:
 | [ONE Personal Assistant](https://brazn.one/en?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | The new AI personal assistant for Windows and Mac, powered by your AI of choice | 💸 **Up to 80% OFF** Personal $1/month billed annually (list $5) · Collaboration 70% off, $3/month (list $10) · Teams 66% off, $5 per user/month (list $15) | 🟢 Nov 27, 2026 - Nov 30, 2026 |
 | [Rakazo](https://rakazo.com/black-friday?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Open-source platform for persistent AI agents, each with its own computer, memory and scheduled routines, reachable from Slack, Teams or email and working with Claude, ChatGPT or any model | **30% OFF** first year of any yearly plan (Standard $144 → $100.80/yr) · code `BLACKFRIDAY30` · new yearly subscriptions only | 🟢 Nov 27, 2026 - Nov 30, 2026 |
 | [Ghost](https://ghostformac.com/black-friday?ref=bf-nikhil&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | AI agent for Mac: say one sentence and it carries out the whole task across your apps, and writes in your voice | 💸 ♾️ **60% OFF** the licence ($249 → $99 once) · auto-applied · AI plan from $19/mo extra | 🟢 Nov 27, 2026 - Dec 1, 2026 |
-| [Off Grid AI Pro](https://getoffgridai.co/pro/) | Private AI that runs on your own computer and phone: meeting notes, dictation, writing assistant and local AI chat | 💸 ♾️ **66% OFF** lifetime licence ($119 → $39.99) · auto-applied, no code · up to 5 devices | Nov 27, 2026 - Dec 1, 2026 |
+| [Off Grid AI Pro](https://getoffgridai.co/pro/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Private AI that runs on your own computer and phone: meeting notes, dictation, writing assistant and local AI chat | 💸 ♾️ **66% OFF** lifetime licence ($119 → $39.99) · auto-applied, no code · up to 5 devices | 🟢 Nov 27, 2026 - Dec 1, 2026 |
 
 ## 🔍 SEO & AI Search Visibility
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -506,7 +506,7 @@ Add it to your website, README, or launch post:
 | [SubManager](https://submanager.app?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Track subscriptions across iOS, macOS and visionOS and never miss a renewal. | 💸 ♾️ **50% OFF** SubManager+ Lifetime | 🟢 Nov 27, 2026 - Nov 30, 2026 |
 | [Small-Business Income & Expense Workbook](https://firstmoverprojects.gumroad.com/l/qzkgfo/CYBER26?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Income and expense workbook with a 2026 contractor-payment log and a flag at the $2,000 line | **25% OFF** · code `CYBER26` | 🟢 Nov 28, 2026 - Nov 30, 2026 |
 | [Drops Bot](https://dropstab.com/products/drops-bot/subscription?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Telegram bot for crypto price, token unlock and wallet alerts, with Polymarket whale tracking | **40% OFF** yearly plans compared with paying monthly (Advanced $348 → $209/year) · auto-applied | 🟢 Nov 28, 2026 - Dec 3, 2026 |
-| [NexaPilot](https://nexapilot.xyz/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Accounts-receivable and payment reminder tool with Xero and QuickBooks Online sync | **40% OFF** all monthly and yearly plans (Starter $19 → $11.40/mo) · code `CYBER40` | Nov 29, 2026 - Dec 7, 2026 |
+| [NexaPilot](https://nexapilot.xyz/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Accounts-receivable and payment reminder tool with Xero and QuickBooks Online sync | **40% OFF** all monthly and yearly plans (Starter $19 → $11.40/mo) · code `CYBER40` | 🟢 Nov 29, 2026 - Dec 7, 2026 |
 
 ## 🧑‍💻 Developer Tools
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -763,7 +763,7 @@ Add it to your website, README, or launch post:
 | [Command Reopen](https://commandreopen.com/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Makes native Cmd+Tab bring back minimized windows or open a new window when apps have none | 💸 ♾️ **50% OFF** Lifetime in-app purchase ($9.99 → $4.99 USD) · Apple code `BF2026` in ten selected Mac App Store regions | 🟢 Nov 27, 2026 - Nov 30, 2026 |
 | [Zhenzhu](https://zhenzhu.app/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026#pricing) | Offline Chinese & Japanese pop-up dictionary, Apple Vision screen OCR, and one-click Anki sentence mining for macOS | 💸 ♾️ **69% OFF** Pro lifetime ($29 → $9, covers 3 Macs & all future updates) · code `BF2026` (auto-applied via /buy) | 🟢 Nov 22, 2026 - Dec 1, 2026 |
 | [CineNotch](https://cinenotch.cam/?ref=twf-nikhila-bf&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Native macOS app that docks Picture in Picture into your MacBook's notch so the video isn't over your work · 72-hour free trial | ♾️ **30% OFF** the one-time license ($14.99 → $10.49) · code `BLACKFRIDAY30` | 🟢 Nov 29, 2026 - Nov 30, 2026 |
-| [Briskmail](https://briskmail.app/?ref=w495&utm_source=bf-lists&utm_medium=link&utm_campaign=bf-lists&utm_content=w495) | Native Gmail app for macOS, with labels, filters, search operators and Gmail or Vim keyboard shortcuts | 💸 ♾️ **51% OFF** one-time licence ($59 → $29) · code `BRISK29` (auto-applied on the website) | Nov 28, 2026 - Dec 1, 2026 |
+| [Briskmail](https://briskmail.app/?ref=w495&utm_source=bf-lists&utm_medium=link&utm_campaign=bf-lists&utm_content=w495) | Native Gmail app for macOS, with labels, filters, search operators and Gmail or Vim keyboard shortcuts | 💸 ♾️ **51% OFF** one-time licence ($59 → $29) · code `BRISK29` (auto-applied on the website) | 🟢 Nov 28, 2026 - Dec 1, 2026 |
 
 ## 🧹 Disk, Files & Backup
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -948,7 +948,7 @@ Add it to your website, README, or launch post:
 | [Domenu](https://domenu.kalifi.ai/recipe-app-no-subscription/?r=gh-twf-bf&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Offline-first recipe keeper, weekly meal planner and grocery list for iPhone, iPad and Apple Watch, with import from Instagram, TikTok, the web and Paprika | 💸 ♾️ **96% OFF** Lifetime ($24.99 → $0.99) · auto-applied in the app | 🟢 Nov 24, 2026 - Nov 30, 2026 |
 | [ChattyFit](https://chatty.fit/?ct=bf-twf&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | AI personal trainer for iPhone that builds workouts around the equipment you have and swaps moves on request · 3 free workouts a month | 💸 **60% OFF** first year of Annual ($99.99 → $39.99) · code [`BLACKFRIDAY60`](https://apps.apple.com/redeem?ctx=offercodes&id=6748089571&code=BLACKFRIDAY60&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) · first-time subscribers | 🟢 Nov 26, 2026 - Dec 1, 2026 |
 | [Diet Tracker](https://diettracker.me/?utm_source=awesome-bfcm-twf&utm_medium=github&utm_campaign=bfcm2026) | Minimal food diary: log meals in seconds, daily and weekly reports, PDF and Excel export. No calorie counting | 💸 ♾️ **60% OFF** lifetime ($50 → $20 one-time) · code `BFCM26`, applied automatically at checkout | 🟢 Nov 27, 2026 - Dec 1, 2026 |
-| [Shymea: Birth Chart Astrology](https://www.shymea.com/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Western astrology app for iPhone and Android with birth charts, compatibility and an AI astrologer | **33% OFF** the first year of Premium yearly ($89.99 → $59.99, then $89.99/year) · new subscribers · auto-applied, no code | Nov 27, 2026 - Dec 2, 2026 |
+| [Shymea: Birth Chart Astrology](https://www.shymea.com/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Western astrology app for iPhone and Android with birth charts, compatibility and an AI astrologer | **33% OFF** the first year of Premium yearly ($89.99 → $59.99, then $89.99/year) · new subscribers · auto-applied, no code | 🟢 Nov 27, 2026 - Dec 2, 2026 |
 
 ## 📚 Courses & Books
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
