@@ -6,7 +6,7 @@
 
 Black Friday, Cyber Monday & holiday deals for developers, techies & entrepreneurs
 
-<!-- stats:start -->🔥 <b>806 deals listed</b> · Updated Dec 1, 2026<!-- stats:end -->
+<!-- stats:start -->🔥 <b>807 deals listed</b> · Updated Dec 1, 2026<!-- stats:end -->
 
 🔎 **[Browse & search all deals](https://twf-nikhila.github.io/Awesome-Black-Friday-Cyber-Monday-deals/)** · 📬 **[Subscribe to get the best deals in your inbox](https://app.vbout.com/subscribe-twf/f/63323)**
 
@@ -71,7 +71,7 @@ Add it to your website, README, or launch post:
 * 💬 [Social Media Tools](#-social-media-tools) (20) - Scheduling, post & carousel creation, LinkedIn & X growth, social analytics
 * 💼 [Business & Operations](#-business--operations) (47) - Customer feedback & support, e-signature, contracts, scheduling, team admin
 * 💰 [Finance, Accounting & Investing](#-finance-accounting--investing) (21) - Invoicing, bookkeeping, budgets & expenses, subscriptions, stocks & trading
-* 🧑‍💻 [Developer Tools](#%E2%80%8D-developer-tools) (63) - Git, databases, APIs, debugging, testing, deploys, servers, monitoring
+* 🧑‍💻 [Developer Tools](#%E2%80%8D-developer-tools) (64) - Git, databases, APIs, debugging, testing, deploys, servers, monitoring
 * 🤖 [AI Coding Agents & MCP Tools](#-ai-coding-agents--mcp-tools) (20) - Coding agents, agent skills & workbenches, MCP servers, prompt testing
 * 🧱 [Boilerplates & Starter Kits](#-boilerplates--starter-kits) (20) - Code templates & components to ship a SaaS or app faster
 * 🎨 [UI Kits, Icons & Design Assets](#-ui-kits-icons--design-assets) (32) - Tailwind/React components, Figma kits, icons, themes, animations
@@ -576,7 +576,7 @@ Add it to your website, README, or launch post:
 | [Staxa](https://staxa.dev/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026#pricing) | Hosting for SaaS with an isolated app, database, subdomain and SSL per customer, provisioned from a dashboard or one API call | 💸 **50% OFF** the first 3 months of Starter ($49 → $24.50/mo) or Growth ($199 → $99.50/mo) · code `STAXABF50` · monthly billing, new subscriptions, first 100 customers | 🟢 Nov 27, 2026 - Nov 30, 2026 |
 | [OpenLLM](https://openllm.sh/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Connect your AI subscriptions, local models and API keys once and use them in any app on any machine | 💸 **50% OFF** OpenLLM Pro for the first 2 months ($30 → $15/mo) · auto-applied · new and free accounts | 🟢 Nov 27, 2026 - Dec 4, 2026 |
 | [ProWebLook](https://proweblook.com/pricing?utm_source=bfcm-twf&utm_medium=referral&utm_campaign=bfcm2026) | Verification and data APIs for developers (email, phone and WhatsApp checks, DNS blacklist, GeoIP, social scrapers) with a 19-tool remote MCP server | **30% OFF** all one-time credit packs and subscriptions (e.g. Email 10K $29 → $20.30, Phone 10K $15 → $10.50) · code `BFCM2026` | 🟢 Nov 29, 2026 - Dec 16, 2026 |
-| [DropsTab API](https://dropstab.com/products/commercial-api) | Crypto market data API with token unlocks, vesting schedules, fundraising rounds and investor portfolios on top of prices | **40% OFF** yearly plans compared with paying monthly (Basic $228 → $137/year) · auto-applied | Nov 30, 2026 - Dec 7, 2026 |
+| [DropsTab API](https://dropstab.com/products/commercial-api?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Crypto market data API with token unlocks, vesting schedules, fundraising rounds and investor portfolios on top of prices | **40% OFF** yearly plans compared with paying monthly (Basic $228 → $137/year) · auto-applied | 🟢 Nov 30, 2026 - Dec 7, 2026 |
 
 ## 🤖 AI Coding Agents & MCP Tools
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
