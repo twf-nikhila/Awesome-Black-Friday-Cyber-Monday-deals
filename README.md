@@ -6,7 +6,7 @@
 
 Black Friday, Cyber Monday & holiday deals for developers, techies & entrepreneurs
 
-<!-- stats:start -->🔥 <b>805 deals listed</b> · Updated Dec 1, 2026<!-- stats:end -->
+<!-- stats:start -->🔥 <b>806 deals listed</b> · Updated Dec 1, 2026<!-- stats:end -->
 
 🔎 **[Browse & search all deals](https://twf-nikhila.github.io/Awesome-Black-Friday-Cyber-Monday-deals/)** · 📬 **[Subscribe to get the best deals in your inbox](https://app.vbout.com/subscribe-twf/f/63323)**
 
@@ -66,7 +66,7 @@ Add it to your website, README, or launch post:
 * 🎤 [Dictation, Transcription & Voice](#-dictation-transcription--voice) (31) - Dictation, meeting notes & call recording, transcription, text to speech, AI voices
 * 📸 [Photo, Image & Screenshot](#-photo-image--screenshot) (52) - Image editing & compression, AI images, screenshots, color tools
 * 📝 [AI Assistants & Writing](#-ai-assistants--writing) (41) - AI chat apps, writing & rewriting, knowledge assistants, resumes
-* 🔍 [SEO & AI Search Visibility](#-seo--ai-search-visibility) (28) - SEO, backlinks, rankings, getting recommended by ChatGPT & co.
+* 🔍 [SEO & AI Search Visibility](#-seo--ai-search-visibility) (29) - SEO, backlinks, rankings, getting recommended by ChatGPT & co.
 * 📣 [Marketing, Email & Lead Gen](#-marketing-email--lead-gen) (44) - Lead finding & outreach, email marketing, ads, analytics, launch directories
 * 💬 [Social Media Tools](#-social-media-tools) (20) - Scheduling, post & carousel creation, LinkedIn & X growth, social analytics
 * 💼 [Business & Operations](#-business--operations) (47) - Customer feedback & support, e-signature, contracts, scheduling, team admin
@@ -360,7 +360,7 @@ Add it to your website, README, or launch post:
 | [ChatSEO](https://chatseo.app/pricing?utm_source=twfnikhila&utm_medium=directory&utm_campaign=black-friday-2026&utm_term=en) | AI SEO assistant connected to live SERPs, keyword data, backlinks and Google Search Console, with agents for keyword research, audits, content and GEO | First year of annual plans at **40% less than monthly billing** (Starter €468 → €280.80, Pro €708 → €424.80) · auto-applied | 🟢 Nov 24, 2026 - Dec 1, 2026 |
 | [LucideSEO](https://www.lucideseo.com/?utm_source=twf-nikhila&utm_medium=directory&utm_campaign=black-friday-2026&ref=twf-nikhila) | Improve your SEO and AI visibility: get more signups from Google and ChatGPT with content written in your voice | 💸 **50% OFF** your first month of Growth or Scale (Growth $99 → $49.50, Scale $299 → $149.50) · code `FRIDAY50` (auto-applied) | 🟢 Nov 26, 2026 - Dec 1, 2026 |
 | [Notra](https://www.usenotra.com/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | AI visibility (GEO) for brands and agencies: shows whether ChatGPT, Claude, Gemini, Copilot and Google AI recommend you and who they name instead, and writes content that helps you get cited | **25% OFF** every paid plan for the first 6 months on monthly billing (Starter $100 → $75/mo, Growth $250 → $187.50/mo, Scale $550 → $412.50/mo) · auto-applied, no code · new customers | 🟢 Nov 27, 2026 - Dec 2, 2026 |
-| [Effortless Backlinks](https://effortlessbacklinks.com) | Gets your website listed on up to 100 vetted directories, submitted by hand with proof of every submission | **30% OFF** every plan (25 directories €79 → €55.30, one-time payment) · code `BF2026` | Nov 27, 2026 - Nov 30, 2026 |
+| [Effortless Backlinks](https://effortlessbacklinks.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Gets your website listed on up to 100 vetted directories, submitted by hand with proof of every submission | **30% OFF** every plan (25 directories €79 → €55.30, one-time payment) · code `BF2026` | 🟢 Nov 27, 2026 - Nov 30, 2026 |
 
 ## 📣 Marketing, Email & Lead Gen
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
