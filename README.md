@@ -298,6 +298,7 @@ A curated list of the best Black Friday and Cyber Monday deals for developers, d
 | [Things 3](https://culturedcode.com/things) | Task manager for Apple | $49.99 | 20% OFF - Nov 24-27 |
 | [OmniFocus](https://omnigroup.com/omnifocus) | GTD task manager | $99.99 | 30% OFF - BLACKFRIDAY |
 | [TickTick](https://ticktick.com) | To-do list & task manager | $27.99/year | 40% OFF Premium |
+| [Taskade](https://www.taskade.com/pricing) | AI app builder and team workspace with Taskade Genesis, Taskade EVE agents, and automations | Pro $10/mo billed yearly ($120/yr) | 30% OFF first invoice on yearly plans for new subscribers — code **CYBER** on the payment page through Dec 31, 2026 |
 | [Toggl Track](https://toggl.com/track) | Time tracking | $10/month | 30% OFF annual plans |
 | [RescueTime](https://rescuetime.com) | Time management | $78/year | 40% OFF - FRIDAY2025 |
 | [Focus](https://heyfocus.com) | Distraction blocker for Mac | $29 | 50% OFF - Nov 20-Dec 2 |
