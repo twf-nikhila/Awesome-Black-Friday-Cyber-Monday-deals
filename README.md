@@ -583,6 +583,7 @@ Add it to your website, README, or launch post:
 | [TranscriptYT](https://transcript-yt.com/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | YouTube transcript API, MCP server, free transcript tool and bulk downloader | **20% OFF** all plans for the first 3 months (Starter $9 → $7.20/mo) and all one-time credit packs · code `BF2026` | 🟢 Dec 3, 2026 - Jan 5, 2027 |
 | [Ofox](https://ofox.ai/promo/gpt-api-december-2026?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Pay-as-you-go API for calling GPT and Gemini models with the OpenAI SDK | **15% OFF** eligible rates on 29 GPT models and Gemini text input/output · auto-applied | 🟢 Dec 1, 2026 - Dec 31, 2026 |
 | [12happy](https://www.12hpy.com/pricing?utm_source=twf&utm_medium=deal-list&utm_campaign=december-2026&utm_content=happy40#happy40) | Uptime monitoring and status pages for websites, APIs and cron jobs | **40% OFF** the first year of Pro, billed yearly ($144 → $86.40, then $144 a year) · code `HAPPY40` | 🟢 Dec 4, 2026 - Dec 31, 2026 |
+| [Sendtern](https://sendtern.com/pricing?promo=GITHUB30&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Transactional email API and SMTP platform with a free tier | **30% OFF** your first month or first year on any paid plan (Hobby $3 → $2.10/mo, Team $10 → $7/mo) · code `GITHUB30` | Dec 8, 2026 - Jan 31, 2027 |
 
 ## 🤖 AI Coding Agents & MCP Tools
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
