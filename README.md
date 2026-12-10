@@ -6,7 +6,7 @@
 
 Black Friday, Cyber Monday & holiday deals for developers, techies & entrepreneurs
 
-<!-- stats:start -->🔥 <b>820 deals listed</b> · Updated Dec 10, 2026<!-- stats:end -->
+<!-- stats:start -->🔥 <b>821 deals listed</b> · Updated Dec 10, 2026<!-- stats:end -->
 
 🔎 **[Browse & search all deals](https://twf-nikhila.github.io/Awesome-Black-Friday-Cyber-Monday-deals/)** · 📬 **[Subscribe to get the best deals in your inbox](https://app.vbout.com/subscribe-twf/f/63323)**
 
@@ -77,7 +77,7 @@ Add it to your website, README, or launch post:
 * 🎨 [UI Kits, Icons & Design Assets](#-ui-kits-icons--design-assets) (32) - Tailwind/React components, Figma kits, icons, themes, animations
 * 🌐 [Website Builders, No-Code & WordPress](#-website-builders-no-code--wordpress) (21) - Site builders, no-code & vibe-coding tools, WordPress themes & plugins
 * 💻 [Mac & Desktop Utilities](#-mac--desktop-utilities) (79) - Clipboard, window & Dock managers, launchers, menu bar, displays
-* 🧹 [Disk, Files & Backup](#-disk-files--backup) (32) - Disk cleaners & analyzers, file managers & search, backup & sync
+* 🧹 [Disk, Files & Backup](#-disk-files--backup) (33) - Disk cleaners & analyzers, file managers & search, backup & sync
 * ✅ [Productivity, Notes & Focus](#-productivity-notes--focus) (64) - Notes, tasks, time tracking, focus & blocking, journaling, email
 * 🔐 [Security & Privacy](#-security--privacy) (34) - Pentesting, threat monitoring, encrypted email & files, privacy tools
 * 📱 [Lifestyle, Health & Travel](#-lifestyle-health--travel) (42) - Fitness, nutrition, travel, home & personal apps
@@ -812,7 +812,7 @@ Add it to your website, README, or launch post:
 | [Filerev](https://filerev.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=cyber30&utm_content=twf) | Duplicate file finder for Google Drive: finds and deletes duplicates in the cloud with no download or sync, and shows folder sizes · free plan available | **30% OFF** the first billing period of any plan, monthly or yearly (e.g. Standard yearly $96 → $67.20) · code `CYBER30` | ~~Nov 28, 2026 - Dec 4, 2026~~ |
 | [Atzuno Safe Data Cleaner](https://www.atzuno.com/go/gh-1128-bf-twf/safe-data-cleaner/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Mac cleaner that rates every item Safe, Review, Backup recommended or Protected and deletes nothing until you approve it | 💸 ♾️ **50% OFF** one-time licence ($24.99 → $12.49) · code `BF50` (applied by the Buy button) | ~~Nov 25, 2026 - Dec 6, 2026~~ |
 | [Sweepvault](https://macappkit.com/sweepvault/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | macOS junk cleaner that shows everything first and keeps a 30-day undo vault | ♾️ **40% OFF** Pro (lifetime $29.99 → $17.99, yearly $12.99 → $7.79) · code `BF2026` | ~~Nov 24, 2026 - Dec 3, 2026~~ |
-| [Tidy Mac](https://tidymac.space/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=xmas2026) | Mac storage cleaner that splits System Data into named parts, maps every folder and sends deletes to the Trash with Undo · free to download and scan | 💸 ♾️ **66% OFF** one-time licence for 2 Macs ($29 → $9.99) · code `SANTA` (auto-applied) · first 20 buyers | Dec 9, 2026 - Dec 31, 2026 |
+| [Tidy Mac](https://tidymac.space/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=xmas2026) | Mac storage cleaner that splits System Data into named parts, maps every folder and sends deletes to the Trash with Undo · free to download and scan | 💸 ♾️ **66% OFF** one-time licence for 2 Macs ($29 → $9.99) · code `SANTA` (auto-applied) · first 20 buyers | 🟢 Dec 9, 2026 - Dec 31, 2026 |
 
 ## ✅ Productivity, Notes & Focus
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
