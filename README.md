@@ -6,7 +6,7 @@
 
 Black Friday, Cyber Monday & holiday deals for developers, techies & entrepreneurs
 
-<!-- stats:start -->🔥 <b>823 deals listed</b> · Updated Dec 13, 2026<!-- stats:end -->
+<!-- stats:start -->🔥 <b>826 deals listed</b> · Updated Dec 13, 2026<!-- stats:end -->
 
 🔎 **[Browse & search all deals](https://twf-nikhila.github.io/Awesome-Black-Friday-Cyber-Monday-deals/)** · 📬 **[Subscribe to get the best deals in your inbox](https://app.vbout.com/subscribe-twf/f/63323)**
 
@@ -75,9 +75,9 @@ Add it to your website, README, or launch post:
 * 🤖 [AI Coding Agents & MCP Tools](#-ai-coding-agents--mcp-tools) (20) - Coding agents, agent skills & workbenches, MCP servers, prompt testing
 * 🧱 [Boilerplates & Starter Kits](#-boilerplates--starter-kits) (20) - Code templates & components to ship a SaaS or app faster
 * 🎨 [UI Kits, Icons & Design Assets](#-ui-kits-icons--design-assets) (32) - Tailwind/React components, Figma kits, icons, themes, animations
-* 🌐 [Website Builders, No-Code & WordPress](#-website-builders-no-code--wordpress) (22) - Site builders, no-code & vibe-coding tools, WordPress themes & plugins
-* 💻 [Mac & Desktop Utilities](#-mac--desktop-utilities) (79) - Clipboard, window & Dock managers, launchers, menu bar, displays
-* 🧹 [Disk, Files & Backup](#-disk-files--backup) (33) - Disk cleaners & analyzers, file managers & search, backup & sync
+* 🌐 [Website Builders, No-Code & WordPress](#-website-builders-no-code--wordpress) (23) - Site builders, no-code & vibe-coding tools, WordPress themes & plugins
+* 💻 [Mac & Desktop Utilities](#-mac--desktop-utilities) (80) - Clipboard, window & Dock managers, launchers, menu bar, displays
+* 🧹 [Disk, Files & Backup](#-disk-files--backup) (34) - Disk cleaners & analyzers, file managers & search, backup & sync
 * ✅ [Productivity, Notes & Focus](#-productivity-notes--focus) (65) - Notes, tasks, time tracking, focus & blocking, journaling, email
 * 🔐 [Security & Privacy](#-security--privacy) (34) - Pentesting, threat monitoring, encrypted email & files, privacy tools
 * 📱 [Lifestyle, Health & Travel](#-lifestyle-health--travel) (42) - Fitness, nutrition, travel, home & personal apps
@@ -476,7 +476,7 @@ Add it to your website, README, or launch post:
 | [Checkout Page](https://checkoutpage.com/black-friday?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Checkout pages, events and forms for tickets, memberships and donations, paid to your own Stripe account | **30% OFF** every paid plan for the first 6 months (monthly) or first year (yearly) · auto-applied · new paid plans | ~~Nov 23, 2026 - Nov 30, 2026~~ |
 | [BoxAudit](https://getboxaudit.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Shipping box optimizer for Shopify, Etsy, ShipStation and Pirate Ship sellers (USPS Cubic and UPS/FedEx dimensional pricing) | **41% OFF** one-time 90-day box audit ($49 → $29) · auto-applied · pay $0 if savings are under $29 | ~~Nov 23, 2026 - Nov 30, 2026~~ |
 | [Clino](https://clino.ch/en?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Employ your cleaner, nanny or carer legally in Switzerland: employment contract, monthly payslips and social-insurance paperwork for every canton | **20% OFF** the annual plan (CHF 238.80 → CHF 191) · no code needed | ~~Nov 23, 2026 - Nov 29, 2026~~ |
-| [ShiftApp](https://shiftapp.com/black-friday?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Employee scheduling software: plan shifts, handle time-off requests and keep staff informed on their phones | 💸 **88% OFF** for 8 months · code `BLACKFRIDAY2026` | 🟢 Nov 23, 2026 - Dec 12, 2026 |
+| [ShiftApp](https://shiftapp.com/black-friday?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Employee scheduling software: plan shifts, handle time-off requests and keep staff informed on their phones | 💸 **88% OFF** for 8 months · code `BLACKFRIDAY2026` | ~~Nov 23, 2026 - Dec 12, 2026~~ |
 | [Faxio](https://faxio.app/pricing?utm_source=awesome_bfcm_twf&utm_medium=deal_listing&utm_campaign=black_friday_2026) | Send a fax online from your browser or Android phone, pay per fax with no subscription | **10% OFF** every web purchase ($2.99 → $2.69 per fax, $9.99 → $8.99 for 5) · auto-applied · web only | ~~Nov 24, 2026 - Dec 1, 2026~~ |
 | [BugSmash](https://bugsmash.io/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Visual feedback on live websites, videos, PDFs and images; clients comment from a link with no account | 💸 **50% OFF** first year on yearly plans (Starter $228 → $114/yr) · code `BLACKFRIDAY50` | ~~Nov 25, 2026 - Nov 30, 2026~~ |
 | [Autentique](https://www.autentique.com.br/en?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | E-signature platform with unlimited documents, users and signers, plus an API | **30% OFF** annual Professional plan ($179 → $119/year) · auto-applied · extra 20% off with code `BFF61H8` | ~~Nov 25, 2026 - Nov 30, 2026~~ |
@@ -694,7 +694,7 @@ Add it to your website, README, or launch post:
 | [Cloudways](https://www.cloudways.com/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Managed cloud hosting for WordPress, WooCommerce, Laravel and PHP apps on DigitalOcean, AWS, Google Cloud and more | 💸 **80% OFF** for 2 months on all products, plus unlimited migrations · code `BFCM802` | ~~Nov 5, 2026 - Dec 4, 2026~~ |
 | [Control](https://cntrl.site/black-friday-2026?utm_source=awesome-bf-twf&utm_medium=deal-list&utm_campaign=bf2026) | Freehand website builder for designers: lay out pages on an open canvas, add ready-made components, publish on your own domain | **30% OFF** first year of yearly plans (Pro $228 → $156/yr · code `PRBF30`, Studio $468 → $324/yr · code `STBF30`) | ~~Nov 26, 2026 - Dec 1, 2026~~ |
 | [Taskade](https://www.taskade.com/pricing/lifetime?utm_source=github_twf&utm_medium=ltd_listing&utm_campaign=lifetime_1212) | AI workspace that builds a live app from one prompt, with your data, AI agents and automations in one place | ♾️ **Lifetime licence from $99** one-time (Starter $99, Pro $199, Business $349; yearly plans are $72, $120 and $300) · no code needed | 🟢 Dec 12, 2026 - Dec 31, 2026 |
-| [DJ-Accessibility Pro for WordPress](https://dj-extensions.com/yootheme/dj-accessibility) | Visitor toolbar for WordPress with text resizing, contrast and color adjustments, and reading tools | 💸 **60% OFF** all DJ-Extensions products · code `XMAS2026` | Dec 21, 2026 - Jan 6, 2027 |
+| [DJ-Accessibility Pro for WordPress](https://dj-extensions.com/yootheme/dj-accessibility?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Visitor toolbar for WordPress with text resizing, contrast and color adjustments, and reading tools | 💸 **60% OFF** all DJ-Extensions products · code `XMAS2026` | ⏳ Dec 21, 2026 - Jan 6, 2027 |
 
 ## 💻 Mac & Desktop Utilities
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -778,7 +778,7 @@ Add it to your website, README, or launch post:
 | [Briskmail](https://briskmail.app/?ref=w495&utm_source=bf-lists&utm_medium=link&utm_campaign=bf-lists&utm_content=w495) | Native Gmail app for macOS, with labels, filters, search operators and Gmail or Vim keyboard shortcuts | 💸 ♾️ **51% OFF** one-time licence ($59 → $29) · code `BRISK29` (auto-applied on the website) | ~~Nov 28, 2026 - Dec 1, 2026~~ |
 | [Loadtide](https://macappkit.com/loadtide/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Native macOS download manager with multi-part downloads, resume, batch patterns and schedules | ♾️ **40% OFF** Pro (lifetime $14.99 → $8.99, yearly $6.99 → $4.19) · code `BF2026` | ~~Nov 24, 2026 - Dec 3, 2026~~ |
 | [Uptend](https://macappkit.com/uptend/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Native macOS app updater for direct downloads, Homebrew and Mac App Store apps | **40% OFF** Pro first year ($9.99 → $5.99) · code `BF2026` | ~~Nov 24, 2026 - Dec 3, 2026~~ |
-| [NeoTiler](https://getneotiler.com/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=ny30) | Native macOS window manager with keyboard shortcuts, custom snap areas, trackpad gestures and live Dock previews | ♾️ **30% OFF** lifetime ($9.99 → $6.99) · code `NY30` (auto-applied) | Dec 12, 2026 - Jan 4, 2027 |
+| [NeoTiler](https://getneotiler.com/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=ny30) | Native macOS window manager with keyboard shortcuts, custom snap areas, trackpad gestures and live Dock previews | ♾️ **30% OFF** lifetime ($9.99 → $6.99) · code `NY30` (auto-applied) | 🟢 Dec 12, 2026 - Jan 4, 2027 |
 
 ## 🧹 Disk, Files & Backup
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -816,7 +816,7 @@ Add it to your website, README, or launch post:
 | [Atzuno Safe Data Cleaner](https://www.atzuno.com/go/gh-1128-bf-twf/safe-data-cleaner/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Mac cleaner that rates every item Safe, Review, Backup recommended or Protected and deletes nothing until you approve it | 💸 ♾️ **50% OFF** one-time licence ($24.99 → $12.49) · code `BF50` (applied by the Buy button) | ~~Nov 25, 2026 - Dec 6, 2026~~ |
 | [Sweepvault](https://macappkit.com/sweepvault/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | macOS junk cleaner that shows everything first and keeps a 30-day undo vault | ♾️ **40% OFF** Pro (lifetime $29.99 → $17.99, yearly $12.99 → $7.79) · code `BF2026` | ~~Nov 24, 2026 - Dec 3, 2026~~ |
 | [Tidy Mac](https://tidymac.space/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=xmas2026) | Mac storage cleaner that splits System Data into named parts, maps every folder and sends deletes to the Trash with Undo · free to download and scan | 💸 ♾️ **66% OFF** one-time licence for 2 Macs ($29 → $9.99) · code `SANTA` (auto-applied) · first 20 buyers | 🟢 Dec 9, 2026 - Dec 31, 2026 |
-| [Headroom for Mac](https://headroomapp.shop/?ref=twf-deals) | Mac disk cleaner for developers: finds AI agent worktrees, Xcode data, old node_modules, caches and duplicates, and explains each item before you clear it · free scan | ♾️ **30% OFF** one-time licence for up to 3 Macs ($19 → $13.30) · auto-applied, no code | Dec 7, 2026 - Dec 31, 2026 |
+| [Headroom for Mac](https://headroomapp.shop/?ref=twf-deals&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Mac disk cleaner for developers: finds AI agent worktrees, Xcode data, old node_modules, caches and duplicates, and explains each item before you clear it · free scan | ♾️ **30% OFF** one-time licence for up to 3 Macs ($19 → $13.30) · auto-applied, no code | 🟢 Dec 7, 2026 - Dec 31, 2026 |
 
 ## ✅ Productivity, Notes & Focus
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
