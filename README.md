@@ -609,7 +609,7 @@ Add it to your website, README, or launch post:
 | [Storewire](https://plugins.hackerman.ge?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Laravel package that lets an online store answer shoppers inside AI assistants, built on the official laravel/mcp (free MIT version: hackerman/storewire-lite) | **40% OFF** single store ($149 → $89) and unlimited ($349 → $209) · auto-applied, no code needed | ~~Nov 27, 2026 - Dec 2, 2026~~ |
 | [1AIVault](https://1aivault.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | One local memory vault for all your AI tools, served back to them over MCP | 💸 ♾️ **50% OFF** Pro one-time licence ($29 → $14.50) · code `BFDEALS50` · bundles **30% OFF** ([Complete](https://stoicsoft.com/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026), all 12 apps: $199 → $139.30) · code `BFDEALSBUNDLE30` | ~~Nov 19, 2026 - Nov 29, 2026~~ |
 
-## 🧱 Boilerplates & Starter Kits
+| [Relaybrook n8n Workflow Packs](https://relaybrook.bytesell.app) | Ready-to-import n8n automation packs: AI lead enrichment, AI inbox triage, content repurposing, crypto alerts | **40% OFF** all packs · code `BLACKFRIDAY40` | Nov 18, 2026 - Dec 1, 2026 |
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
 |:-:|:-:|:-:|:-:|
 | [ShipAhead](https://shipahe.ad?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Ship your SaaS in a weekend with Nuxt Starter Kit | 💸 ♾️ **50% OFF** · auto-applied | 🟢 Nov 1, 2026 - Dec 31, 2026 |
