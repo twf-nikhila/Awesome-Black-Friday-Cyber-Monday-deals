@@ -6,7 +6,12 @@
 
 Black Friday, Cyber Monday, Christmas & New Year deals for developers, techies & entrepreneurs
 
-🎄 **Makers:** has your deal ended? Open a PR to update your row with your Christmas, New Year or any other current offer and we'll make it live again.
+</div>
+
+> [!TIP]
+> 🎄 **Makers: has your deal ended?** Open a PR to update your row with your Christmas, New Year or any other current offer and we'll make it live again.
+
+<div align="center">
 
 <!-- stats:start -->🔥 <b>834 deals listed</b> · Updated Dec 18, 2026<!-- stats:end -->
 
