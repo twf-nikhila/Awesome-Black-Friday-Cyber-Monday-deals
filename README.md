@@ -13,7 +13,7 @@ Black Friday, Cyber Monday, Christmas & New Year deals for developers, techies &
 
 <div align="center">
 
-<!-- stats:start -->🔥 <b>834 deals listed</b> · Updated Dec 18, 2026<!-- stats:end -->
+<!-- stats:start -->🔥 <b>835 deals listed</b> · Updated Dec 18, 2026<!-- stats:end -->
 
 🔎 **[Browse & search all deals](https://twf-nikhila.github.io/Awesome-Black-Friday-Cyber-Monday-deals/)** · 📬 **[Subscribe to get the best deals in your inbox](https://app.vbout.com/subscribe-twf/f/63323)**
 
@@ -78,7 +78,7 @@ Add it to your website, README, or launch post:
 * 💬 [Social Media Tools](#-social-media-tools) (21) - Scheduling, post & carousel creation, LinkedIn & X growth, social analytics
 * 💼 [Business & Operations](#-business--operations) (48) - Customer feedback & support, e-signature, contracts, scheduling, team admin
 * 💰 [Finance, Accounting & Investing](#-finance-accounting--investing) (21) - Invoicing, bookkeeping, budgets & expenses, subscriptions, stocks & trading
-* 🧑‍💻 [Developer Tools](#%E2%80%8D-developer-tools) (68) - Git, databases, APIs, debugging, testing, deploys, servers, monitoring
+* 🧑‍💻 [Developer Tools](#%E2%80%8D-developer-tools) (69) - Git, databases, APIs, debugging, testing, deploys, servers, monitoring
 * 🤖 [AI Coding Agents & MCP Tools](#-ai-coding-agents--mcp-tools) (20) - Coding agents, agent skills & workbenches, MCP servers, prompt testing
 * 🧱 [Boilerplates & Starter Kits](#-boilerplates--starter-kits) (20) - Code templates & components to ship a SaaS or app faster
 * 🎨 [UI Kits, Icons & Design Assets](#-ui-kits-icons--design-assets) (32) - Tailwind/React components, Figma kits, icons, themes, animations
@@ -595,7 +595,7 @@ Add it to your website, README, or launch post:
 | [12happy](https://www.12hpy.com/pricing?utm_source=twf&utm_medium=deal-list&utm_campaign=december-2026&utm_content=happy40#happy40) | Uptime monitoring and status pages for websites, APIs and cron jobs | **40% OFF** the first year of Pro, billed yearly ($144 → $86.40, then $144 a year) · code `HAPPY40` | 🟢 Dec 4, 2026 - Dec 31, 2026 |
 | [Sendtern](https://sendtern.com/pricing?promo=GITHUB30&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Transactional email API and SMTP platform with a free tier | **30% OFF** your first month or first year on any paid plan (Hobby $3 → $2.10/mo, Team $10 → $7/mo) · code `GITHUB30` | 🟢 Dec 8, 2026 - Jan 31, 2027 |
 | [LoupeKit](https://loupekit.com/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=lifetime-launch) | Browser extension that reads a page's tech stack, design tokens and box model, and scores how much looks AI generated | 💸 ♾️ **60% OFF** lifetime licence (€49.99 → €19.99) · no code needed | 🟢 Dec 14, 2026 - Jan 5, 2027 |
-| [Ofox DeepSeek Weekend Pass](https://ofox.ai/promo/deepseek-weekend?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=deepseek_weekend_1214&utm_content=offer_row) | Pay-as-you-go API for DeepSeek V4.1 Flash 1214 | 💸 **50% OFF** DeepSeek's official weekend rates ($0.075 input and $0.30 output per 1M tokens) · auto-applied | Dec 19, 2026 - Dec 20, 2026 |
+| [Ofox DeepSeek Weekend Pass](https://ofox.ai/promo/deepseek-weekend?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=deepseek_weekend_1214&utm_content=offer_row) | Pay-as-you-go API for DeepSeek V4.1 Flash 1214 | 💸 **50% OFF** DeepSeek's official weekend rates ($0.075 input and $0.30 output per 1M tokens) · auto-applied | ⏳ Dec 19, 2026 - Dec 20, 2026 |
 
 ## 🤖 AI Coding Agents & MCP Tools
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -1055,9 +1055,9 @@ Add it to your website, README, or launch post:
 | [OneFocus](https://press.oneapps.studio/black-friday-2026/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Native Mac, iPhone and iPad app that starts a focus session and shows your focus history | ♾️ **FREE** lifetime upgrade (normally $9.99) · choose OneFocus Pro Lifetime in the app, no code needed · not available in mainland China | ~~Nov 27, 2026 - Nov 30, 2026~~ |
 | [Cameleon Skins For Safari](https://caddora.ie/go/gh-1128-bf-twf/cameleon/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Safari extension for Mac that recolours any website with one of six skins, four dark and two light | **FREE** on the Mac App Store (regular $2.99) · no code needed | ~~Nov 25, 2026 - Dec 6, 2026~~ |
 | [HiAPI AI Christmas Photo](https://hiapi.ai/en/tools/ai-christmas-photo?utm_source=github&utm_medium=referral&utm_campaign=xmas2026&utm_content=twf-free) | Free web tool that turns one selfie into a Christmas photo or profile picture in about 30 seconds | **FREE** · 3 photos a day, no sign-up | 🟢 Dec 8, 2026 - Dec 31, 2026 |
-| [CueLens: Floating Teleprompter](https://apps.apple.com/us/app/cuelens-floating-teleprompter/id6846530198?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Floating teleprompter for iPhone that hovers over TikTok, Reels, YouTube, CapCut and Zoom, with voice-follow scrolling | **FREE** Lifetime Pro in-app purchase (normally $69.99) · no code needed | 🟢 Dec 14, 2026 - Dec 17, 2026 |
-| [VeloSign: Fill & Sign PDF](https://apps.apple.com/us/app/velosign-fill-sign-pdf/id6846526528?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | On-device iPhone PDF signer, form filler and scanner | **FREE** Lifetime Pro in-app purchase (normally $49.99) · no code needed | 🟢 Dec 14, 2026 - Dec 17, 2026 |
-| [MeowChat: Cat Translator & Toy](https://apps.apple.com/us/app/meowchat-cat-translator-toy/id6469098971?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Cat meow translator, cat soundboard and daily cat mood log for iPhone and iPad | **FREE** lifetime Remove Ads unlock (normally $4.99; separate from the optional VIP subscription) · auto-applied in app | 🟢 Dec 14, 2026 - Dec 17, 2026 |
+| [CueLens: Floating Teleprompter](https://apps.apple.com/us/app/cuelens-floating-teleprompter/id6846530198?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Floating teleprompter for iPhone that hovers over TikTok, Reels, YouTube, CapCut and Zoom, with voice-follow scrolling | **FREE** Lifetime Pro in-app purchase (normally $69.99) · no code needed | ~~Dec 14, 2026 - Dec 17, 2026~~ |
+| [VeloSign: Fill & Sign PDF](https://apps.apple.com/us/app/velosign-fill-sign-pdf/id6846526528?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | On-device iPhone PDF signer, form filler and scanner | **FREE** Lifetime Pro in-app purchase (normally $49.99) · no code needed | ~~Dec 14, 2026 - Dec 17, 2026~~ |
+| [MeowChat: Cat Translator & Toy](https://apps.apple.com/us/app/meowchat-cat-translator-toy/id6469098971?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Cat meow translator, cat soundboard and daily cat mood log for iPhone and iPad | **FREE** lifetime Remove Ads unlock (normally $4.99; separate from the optional VIP subscription) · auto-applied in app | ~~Dec 14, 2026 - Dec 17, 2026~~ |
 
 # 📅 Previous years
 
