@@ -25,6 +25,8 @@ Maintained by Nikhil · 👋 Let's connect: **[X](https://x.com/HeyNikhila)** ·
 
 # ✍️ Add Your Deal
 
+🎄 **Makers:** has your deal ended? Open a PR to update your row with your Christmas, New Year or any other current offer and we'll make it live again.
+
 Listing is free, and the 10 best deals get featured in our newsletter.
 
 1. 🔁 [Edit the README](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals/edit/main/README.md) and add one row at the **end** of the right category's table, then open a pull request. Pick the category by what the product **does** (e.g. a video editor goes in Video, whether it's an app, SaaS or AI)
@@ -87,6 +89,8 @@ Add it to your website, README, or launch post:
 * 🔖 [Other places to list Black Friday Deals](#-other-places-to-list-black-friday-deals) - More lists and trackers to submit your deal to
 
 **Legend:** 💸 50% OFF or more · ♾️ Lifetime / buy-once deal · 🟢 Live now · ⏳ Not started yet · ~~Dates~~ Ended
+
+🎄 **Makers:** has your deal ended? Open a PR to update your row with your Christmas, New Year or any other current offer and we'll make it live again.
 
 **Special Request 👉** ⭐ Star this repository so it becomes trending on Black Friday!
 
