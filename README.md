@@ -6,7 +6,7 @@
 
 Black Friday, Cyber Monday & holiday deals for developers, techies & entrepreneurs
 
-<!-- stats:start -->🔥 <b>833 deals listed</b> · Updated Dec 18, 2026<!-- stats:end -->
+<!-- stats:start -->🔥 <b>834 deals listed</b> · Updated Dec 18, 2026<!-- stats:end -->
 
 🔎 **[Browse & search all deals](https://twf-nikhila.github.io/Awesome-Black-Friday-Cyber-Monday-deals/)** · 📬 **[Subscribe to get the best deals in your inbox](https://app.vbout.com/subscribe-twf/f/63323)**
 
@@ -68,7 +68,7 @@ Add it to your website, README, or launch post:
 * 📝 [AI Assistants & Writing](#-ai-assistants--writing) (41) - AI chat apps, writing & rewriting, knowledge assistants, resumes
 * 🔍 [SEO & AI Search Visibility](#-seo--ai-search-visibility) (30) - SEO, backlinks, rankings, getting recommended by ChatGPT & co.
 * 📣 [Marketing, Email & Lead Gen](#-marketing-email--lead-gen) (44) - Lead finding & outreach, email marketing, ads, analytics, launch directories
-* 💬 [Social Media Tools](#-social-media-tools) (20) - Scheduling, post & carousel creation, LinkedIn & X growth, social analytics
+* 💬 [Social Media Tools](#-social-media-tools) (21) - Scheduling, post & carousel creation, LinkedIn & X growth, social analytics
 * 💼 [Business & Operations](#-business--operations) (48) - Customer feedback & support, e-signature, contracts, scheduling, team admin
 * 💰 [Finance, Accounting & Investing](#-finance-accounting--investing) (21) - Invoicing, bookkeeping, budgets & expenses, subscriptions, stocks & trading
 * 🧑‍💻 [Developer Tools](#%E2%80%8D-developer-tools) (68) - Git, databases, APIs, debugging, testing, deploys, servers, monitoring
@@ -438,7 +438,7 @@ Add it to your website, README, or launch post:
 | [BuzzBuff](https://buzzbuff.com/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Paste any YouTube channel and get a visual report of what works on it: breakout videos, momentum, best video length and posting rhythm, from public data | **40% OFF** your first payment (Pro yearly $95 → $57, Max yearly $287 → $172.20) · code `CYBER40` | ~~Nov 28, 2026 - Dec 2, 2026~~ |
 | [1MarketingTool](https://1marketingtool.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Local-first marketing desktop app for AI campaigns, publishing to 17 networks and SEO audits | 💸 ♾️ **50% OFF** Pro one-time licence ($29 → $14.50) · code `BFDEALS50` · bundles **30% OFF** ([Complete](https://stoicsoft.com/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026), all 12 apps: $199 → $139.30) · code `BFDEALSBUNDLE30` | ~~Nov 19, 2026 - Nov 29, 2026~~ |
 | [Mash Fleet](https://mashfleet.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Lifetime bundle of five tools for X, LinkedIn, bookmarks, scheduling and analytics: Tweetsmash, LinkedMash, Agentmash, Schedulemash and Mashpulse | ♾️ **Lifetime bundle from $299, paid once** instead of $645/yr for the five plans · price rises every 5 buyers ($349, $399, up to $449) · no code needed | ~~Nov 28, 2026 - Dec 1, 2026~~ |
-| [post2all](https://www.post2all.com/pricing?utm_source=twf&utm_medium=deal-list&utm_campaign=christmas-2026) | Social media scheduler for 15 networks: let ChatGPT, Claude or your own agent draft and schedule posts, or do it yourself in the app | **25% to 40% OFF** the first year of yearly plans (Creator $190 → $142.50, Business $390 → $253.50, Agency $790 → $474) · auto-applied | Dec 16, 2026 - Dec 25, 2026 |
+| [post2all](https://www.post2all.com/pricing?utm_source=twf&utm_medium=deal-list&utm_campaign=christmas-2026) | Social media scheduler for 15 networks: let ChatGPT, Claude or your own agent draft and schedule posts, or do it yourself in the app | **25% to 40% OFF** the first year of yearly plans (Creator $190 → $142.50, Business $390 → $253.50, Agency $790 → $474) · auto-applied | 🟢 Dec 16, 2026 - Dec 25, 2026 |
 
 ## 💼 Business & Operations
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -763,7 +763,7 @@ Add it to your website, README, or launch post:
 | [EasySwitch](https://easyswitch.realbrain.cc/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Software KVM for macOS, Windows and Linux: one keyboard and mouse across your computers on the local network, with a shared clipboard and file transfer | 💸 ♾️ **34–51% OFF** one-time purchase (Pro $49 → $29) · auto-applied | ~~Nov 27, 2026 - Nov 30, 2026~~ |
 | [Lunille](https://lunille.com/?ref=gh-twf-bfcm&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Mac notch app where Luni, a little moon behind the camera, reacts to your music, AirPods and the weather | ♾️ **Launch price $9.99** one-time, up to 3 Macs ($14.99 from Dec 1) · auto-applied | ~~Oct 17, 2026 - Nov 30, 2026~~ |
 | [DockMagic](https://dockmagic.app/?utm_source=twf-nikhila&utm_medium=referral&utm_campaign=bf_2026#dm-pricing) | A second Dock for your Mac that keeps live widgets, from Claude and Codex usage limits to site uptime, next to your apps | 💸 ♾️ **Up to 50% OFF** lifetime licences (1 Mac $25 → $12.99, 2 Macs $40 → $19.99, 3 Macs $60 → $29.99) · auto-applied | ~~Nov 3, 2026 - Nov 30, 2026~~ |
-| [Clearpane](https://getclearpane.app/?utm_source=twf-bf&utm_campaign=bf2026#pricing) | Activity Monitor in plain English: one sentence on what's slowing your Mac, every process explained, and whether it's safe to quit | 💸 ♾️ **53% OFF** one-time ($19 → $9, 2 Macs) · auto-applied, no code | Dec 9, 2026 - Jan 1, 2027 |
+| [Clearpane](https://getclearpane.app/?utm_source=twf-bf&utm_campaign=bf2026#pricing) | Activity Monitor in plain English: one sentence on what's slowing your Mac, every process explained, and whether it's safe to quit | 💸 ♾️ **53% OFF** one-time ($19 → $9, 2 Macs) · auto-applied, no code | 🟢 Dec 9, 2026 - Jan 1, 2027 |
 | [Tidyware](https://tidyware.app/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | 5 native Mac apps from one indie studio: on-device transcription, Apple Notes for Claude and Cursor, a duplicate finder, a batch HEIC/WebP converter and a keep-awake menu bar app | ♾️ **30% OFF** every one-time licence ($19 → $13.30, $15 → $10.50, $9 → $6.30) · code `BF2026` | ~~Nov 24, 2026 - Dec 1, 2026~~ |
 | [AbcTab](https://solocraft.app/abctab?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Native macOS ⌘-Tab switcher with first-letter jump and multi-window and terminal tab lists, with no Screen Recording permission and no telemetry | 💸 ♾️ **50% OFF** lifetime licence ($9.99 → $4.99) · code `BF50` | ~~Nov 27, 2026 - Dec 2, 2026~~ |
 | [Switchy](https://getswitchy.app/black-friday?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Menu bar utility with 31 one-click Mac switches (Dark Mode, Keep Awake, hide desktop icons and more), plus deploy status, 2FA codes and Claude/Codex usage limits | 💸 ♾️ **50% OFF** one-time purchase ($4.99 → $2.49, up to 3 Macs) · code `BLACKFRIDAY50` (pre-filled by the Buy button) · free 7-day trial | ~~Nov 23, 2026 - Dec 1, 2026~~ |
