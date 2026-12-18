@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="assets/brand/logo.png" width="112" height="112" alt="Awesome Black Friday & Cyber Monday Deals">
+<img src="assets/brand/logo.png" width="112" height="112" alt="Awesome Black Friday, Cyber Monday, Christmas & New Year Deals">
 
-# Awesome Black Friday & Cyber Monday Deals 2026
+# Awesome Black Friday, Cyber Monday, Christmas & New Year Deals 2026
 
-Black Friday, Cyber Monday & holiday deals for developers, techies & entrepreneurs
+Black Friday, Cyber Monday, Christmas & New Year deals for developers, techies & entrepreneurs
+
+🎄 **Makers:** has your deal ended? Open a PR to update your row with your Christmas, New Year or any other current offer and we'll make it live again.
 
 <!-- stats:start -->🔥 <b>834 deals listed</b> · Updated Dec 18, 2026<!-- stats:end -->
 
@@ -24,8 +26,6 @@ Maintained by Nikhil · 👋 Let's connect: **[X](https://x.com/HeyNikhila)** ·
 - 🔢 **Live deal counts** in the Table of Contents, updated automatically.
 
 # ✍️ Add Your Deal
-
-🎄 **Makers:** has your deal ended? Open a PR to update your row with your Christmas, New Year or any other current offer and we'll make it live again.
 
 Listing is free, and the 10 best deals get featured in our newsletter.
 
@@ -89,8 +89,6 @@ Add it to your website, README, or launch post:
 * 🔖 [Other places to list Black Friday Deals](#-other-places-to-list-black-friday-deals) - More lists and trackers to submit your deal to
 
 **Legend:** 💸 50% OFF or more · ♾️ Lifetime / buy-once deal · 🟢 Live now · ⏳ Not started yet · ~~Dates~~ Ended
-
-🎄 **Makers:** has your deal ended? Open a PR to update your row with your Christmas, New Year or any other current offer and we'll make it live again.
 
 **Special Request 👉** ⭐ Star this repository so it becomes trending on Black Friday!
 
