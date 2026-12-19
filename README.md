@@ -13,7 +13,7 @@ Black Friday, Cyber Monday, Christmas & New Year deals for developers, techies &
 
 <div align="center">
 
-<!-- stats:start -->🔥 <b>835 deals listed</b> · Updated Dec 19, 2026<!-- stats:end -->
+<!-- stats:start -->🔥 <b>836 deals listed</b> · Updated Dec 19, 2026<!-- stats:end -->
 
 🔎 **[Browse & search all deals](https://twf-nikhila.github.io/Awesome-Black-Friday-Cyber-Monday-deals/)** · 📬 **[Subscribe to get the best deals in your inbox](https://app.vbout.com/subscribe-twf/f/63323)**
 
@@ -90,7 +90,7 @@ Add it to your website, README, or launch post:
 * 📱 [Lifestyle, Health & Travel](#-lifestyle-health--travel) (43) - Fitness, nutrition, travel, home & personal apps
 * 📚 [Courses & Books](#-courses--books) (42) - Courses, books, certifications & guides
 * 📩 [Newsletters, Communities & Databases](#-newsletters-communities--databases) (8) - Paid newsletters, communities, curated databases & lists
-* 🎁 [Free Stuff](#-free-stuff) (13) - Free credits, free plans, giveaways
+* 🎁 [Free Stuff](#-free-stuff) (14) - Free credits, free plans, giveaways
 * 🔖 [Other places to list Black Friday Deals](#-other-places-to-list-black-friday-deals) - More lists and trackers to submit your deal to
 
 **Legend:** 💸 50% OFF or more · ♾️ Lifetime / buy-once deal · 🟢 Live now · ⏳ Not started yet · ~~Dates~~ Ended
@@ -1058,7 +1058,7 @@ Add it to your website, README, or launch post:
 | [CueLens: Floating Teleprompter](https://apps.apple.com/us/app/cuelens-floating-teleprompter/id6846530198?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Floating teleprompter for iPhone that hovers over TikTok, Reels, YouTube, CapCut and Zoom, with voice-follow scrolling | **FREE** Lifetime Pro in-app purchase (normally $69.99) · no code needed | ~~Dec 14, 2026 - Dec 17, 2026~~ |
 | [VeloSign: Fill & Sign PDF](https://apps.apple.com/us/app/velosign-fill-sign-pdf/id6846526528?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | On-device iPhone PDF signer, form filler and scanner | **FREE** Lifetime Pro in-app purchase (normally $49.99) · no code needed | ~~Dec 14, 2026 - Dec 17, 2026~~ |
 | [MeowChat: Cat Translator & Toy](https://apps.apple.com/us/app/meowchat-cat-translator-toy/id6469098971?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Cat meow translator, cat soundboard and daily cat mood log for iPhone and iPad | **FREE** lifetime Remove Ads unlock (normally $4.99; separate from the optional VIP subscription) · auto-applied in app | ~~Dec 14, 2026 - Dec 17, 2026~~ |
-| [Healia: Sleep Score & Recovery](https://apps.apple.com/us/app/healia-sleep-score-recovery/id6812623223?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=christmas2026) | Sleep score, recovery and readiness for Apple Watch and iPhone, on-device with no account needed | **FREE** Lifetime Pro (normally $24.99) · no code needed | Dec 26, 2026 - Dec 27, 2026 |
+| [Healia: Sleep Score & Recovery](https://apps.apple.com/us/app/healia-sleep-score-recovery/id6812623223?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=christmas2026) | Sleep score, recovery and readiness for Apple Watch and iPhone, on-device with no account needed | **FREE** Lifetime Pro (normally $24.99) · no code needed | ⏳ Dec 26, 2026 - Dec 27, 2026 |
 
 # 📅 Previous years
 
