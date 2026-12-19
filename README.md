@@ -13,7 +13,7 @@ Black Friday, Cyber Monday, Christmas & New Year deals for developers, techies &
 
 <div align="center">
 
-<!-- stats:start -->🔥 <b>836 deals listed</b> · Updated Dec 19, 2026<!-- stats:end -->
+<!-- stats:start -->🔥 <b>837 deals listed</b> · Updated Dec 19, 2026<!-- stats:end -->
 
 🔎 **[Browse & search all deals](https://twf-nikhila.github.io/Awesome-Black-Friday-Cyber-Monday-deals/)** · 📬 **[Subscribe to get the best deals in your inbox](https://app.vbout.com/subscribe-twf/f/63323)**
 
@@ -78,7 +78,7 @@ Add it to your website, README, or launch post:
 * 💬 [Social Media Tools](#-social-media-tools) (21) - Scheduling, post & carousel creation, LinkedIn & X growth, social analytics
 * 💼 [Business & Operations](#-business--operations) (48) - Customer feedback & support, e-signature, contracts, scheduling, team admin
 * 💰 [Finance, Accounting & Investing](#-finance-accounting--investing) (21) - Invoicing, bookkeeping, budgets & expenses, subscriptions, stocks & trading
-* 🧑‍💻 [Developer Tools](#%E2%80%8D-developer-tools) (69) - Git, databases, APIs, debugging, testing, deploys, servers, monitoring
+* 🧑‍💻 [Developer Tools](#%E2%80%8D-developer-tools) (70) - Git, databases, APIs, debugging, testing, deploys, servers, monitoring
 * 🤖 [AI Coding Agents & MCP Tools](#-ai-coding-agents--mcp-tools) (20) - Coding agents, agent skills & workbenches, MCP servers, prompt testing
 * 🧱 [Boilerplates & Starter Kits](#-boilerplates--starter-kits) (20) - Code templates & components to ship a SaaS or app faster
 * 🎨 [UI Kits, Icons & Design Assets](#-ui-kits-icons--design-assets) (32) - Tailwind/React components, Figma kits, icons, themes, animations
@@ -596,7 +596,7 @@ Add it to your website, README, or launch post:
 | [Sendtern](https://sendtern.com/pricing?promo=GITHUB30&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Transactional email API and SMTP platform with a free tier | **30% OFF** your first month or first year on any paid plan (Hobby $3 → $2.10/mo, Team $10 → $7/mo) · code `GITHUB30` | 🟢 Dec 8, 2026 - Jan 31, 2027 |
 | [LoupeKit](https://loupekit.com/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=lifetime-launch) | Browser extension that reads a page's tech stack, design tokens and box model, and scores how much looks AI generated | 💸 ♾️ **60% OFF** lifetime licence (€49.99 → €19.99) · no code needed | 🟢 Dec 14, 2026 - Jan 5, 2027 |
 | [Ofox DeepSeek Weekend Pass](https://ofox.ai/promo/deepseek-weekend?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=deepseek_weekend_1214&utm_content=offer_row) | Pay-as-you-go API for DeepSeek V4.1 Flash 1214 | 💸 **50% OFF** DeepSeek's official weekend rates ($0.075 input and $0.30 output per 1M tokens) · auto-applied | 🟢 Dec 19, 2026 - Dec 20, 2026 |
-| [PepeHost](https://pepehost.eu/en/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Minecraft server hosting from Poland with weekly billing from €0.99 and a free 7-day test server | **10% extra balance** on top-ups · code `PEPEHOST10` | Dec 19, 2026 - Dec 31, 2026 |
+| [PepeHost](https://pepehost.eu/en/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Minecraft server hosting from Poland with weekly billing from €0.99 and a free 7-day test server | **10% extra balance** on top-ups · code `PEPEHOST10` | 🟢 Dec 19, 2026 - Dec 31, 2026 |
 
 ## 🤖 AI Coding Agents & MCP Tools
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
