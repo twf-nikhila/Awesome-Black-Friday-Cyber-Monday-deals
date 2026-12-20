@@ -13,7 +13,7 @@ Black Friday, Cyber Monday, Christmas & New Year deals for developers, techies &
 
 <div align="center">
 
-<!-- stats:start -->🔥 <b>837 deals listed</b> · Updated Dec 19, 2026<!-- stats:end -->
+<!-- stats:start -->🔥 <b>837 deals listed</b> · Updated Dec 20, 2026<!-- stats:end -->
 
 🔎 **[Browse & search all deals](https://twf-nikhila.github.io/Awesome-Black-Friday-Cyber-Monday-deals/)** · 📬 **[Subscribe to get the best deals in your inbox](https://app.vbout.com/subscribe-twf/f/63323)**
 
