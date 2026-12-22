@@ -984,6 +984,7 @@ Add it to your website, README, or launch post:
 | [Diet Tracker](https://diettracker.me/?utm_source=awesome-bfcm-twf&utm_medium=github&utm_campaign=bfcm2026) | Minimal food diary: log meals in seconds, daily and weekly reports, PDF and Excel export. No calorie counting | 💸 ♾️ **60% OFF** lifetime ($50 → $20 one-time) · code `BFCM26`, applied automatically at checkout | ~~Nov 27, 2026 - Dec 1, 2026~~ |
 | [Shymea: Birth Chart Astrology](https://www.shymea.com/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Western astrology app for iPhone and Android with birth charts, compatibility and an AI astrologer | **33% OFF** the first year of Premium yearly ($89.99 → $59.99, then $89.99/year) · new subscribers · auto-applied, no code | ~~Nov 27, 2026 - Dec 2, 2026~~ |
 | [SquatPulse](https://apps.apple.com/us/app/squatpulse-squat-counter/id6805304192?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | iPhone squat counter that counts reps automatically with the phone in your pocket or on camera | 💸 ♾️ **80% OFF** Lifetime Pro ($9.99 → $1.99) · code `GOODREVIEW` (redeem via the gift button on the in-app paywall) | 🟢 Dec 14, 2026 - Dec 31, 2026 |
+| [Dropify](https://dropify.cloud/pricing) | Alerts for drops, restocks and price changes at official artist and brand stores | ♾️ **$15 LIFETIME** All Access, then $25 · auto-applied, no code | Dec 22, 2026 - Dec 28, 2026 |
 
 ## 📚 Courses & Books
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
