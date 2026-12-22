@@ -899,6 +899,7 @@ Add it to your website, README, or launch post:
 | [Fillhand](https://macappkit.com/chrome/fillhand/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Chrome extension that fills and submits web forms row by row from Excel or CSV files | ♾️ **40% OFF** Pro (lifetime $99 → $59.40, yearly $69 → $41.40) · code `CYBER40` | 🟢 Dec 1, 2026 - Dec 31, 2026 |
 | [Clipverb](https://clipverb.app/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Paste a video link and it files a Markdown note in a folder you choose, from the video's own captions or a summary on your own AI key | 💸 ♾️ **50% OFF** one-time licence key from clipverb.app · code `NY50` at checkout | 🟢 Dec 1, 2026 - Jan 10, 2027 |
 | [Matter Mail](https://mattermail.app/?ref=bf-deals-twf&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Email app for iPhone, iPad, Mac, Apple Watch and Android that lets you clear unread mail one swipe at a time | **33% OFF** Pro yearly ($29.99 → $19.99) · auto-applied, no code | 🟢 Dec 6, 2026 - Jan 3, 2027 |
+| [MDash — Markdown to PDF](https://apps.apple.com/app/apple-store/id6792581826?pt=129192922&ct=twf&mt=8) | Mac app that turns Markdown into clean, print-ready PDFs, with no LaTeX and no setup | 💸 ♾️ **50% OFF** the One-Time Unlock · auto-applied, no code needed | Dec 21, 2026 - Jan 10, 2027 |
 
 ## 🔐 Security & Privacy
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
