@@ -988,6 +988,7 @@ Add it to your website, README, or launch post:
 | [Shymea: Birth Chart Astrology](https://www.shymea.com/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Western astrology app for iPhone and Android with birth charts, compatibility and an AI astrologer | **33% OFF** the first year of Premium yearly ($89.99 → $59.99, then $89.99/year) · new subscribers · auto-applied, no code | ~~Nov 27, 2026 - Dec 2, 2026~~ |
 | [SquatPulse](https://apps.apple.com/us/app/squatpulse-squat-counter/id6805304192?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | iPhone squat counter that counts reps automatically with the phone in your pocket or on camera | 💸 ♾️ **80% OFF** Lifetime Pro ($9.99 → $1.99) · code `GOODREVIEW` (redeem via the gift button on the in-app paywall) | 🟢 Dec 14, 2026 - Dec 31, 2026 |
 | [Grid Hound](https://gridhound.app/pricing/?utm_source=twf&utm_medium=deals&utm_campaign=holiday-2026) | Plans MGRS land-navigation lanes on Mac or Windows, with true-scale USGS prints on Mac · free to start | 💸 ♾️ **50% OFF** one-time licence ($29 → $14.50) · code `HOLIDAY` | Dec 6, 2026 - Dec 24, 2026 |
+| [Undersleep](https://apps.apple.com/app/apple-store/id6803688584?pt=129192922&ct=twf&mt=8) | iPhone and Apple Watch app that shows your last two weeks of sleep in one number | 💸 ♾️ **50% OFF** the one-time unlock · auto-applied, no code | Dec 21, 2026 - Jan 10, 2027 |
 
 ## 📚 Courses & Books
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
