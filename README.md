@@ -794,6 +794,7 @@ Add it to your website, README, or launch post:
 | [Loadtide](https://macappkit.com/loadtide/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Native macOS download manager with multi-part downloads, resume, batch patterns and schedules | ♾️ **40% OFF** Pro (lifetime $14.99 → $8.99, yearly $6.99 → $4.19) · code `BF2026` | ~~Nov 24, 2026 - Dec 3, 2026~~ |
 | [Uptend](https://macappkit.com/uptend/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Native macOS app updater for direct downloads, Homebrew and Mac App Store apps | **40% OFF** Pro first year ($9.99 → $5.99) · code `BF2026` | ~~Nov 24, 2026 - Dec 3, 2026~~ |
 | [NeoTiler](https://getneotiler.com/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=ny30) | Native macOS window manager with keyboard shortcuts, custom snap areas, trackpad gestures and live Dock previews | ♾️ **30% OFF** lifetime ($9.99 → $6.99) · code `NY30` (auto-applied) | 🟢 Dec 12, 2026 - Jan 4, 2027 |
+| [LeafyApp](https://getleafyapp.com/?ref=twf-deals) | Mac app that explains any word on your screen in the sentence it's in, even in a PDF or a video | 💸 **83% OFF** first year of Pro ($59.99 → $9.99), or first month $6.99 → $1.50 · auto-applied, no code | Dec 22, 2026 - Dec 31, 2026 |
 
 ## 🧹 Disk, Files & Backup
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
