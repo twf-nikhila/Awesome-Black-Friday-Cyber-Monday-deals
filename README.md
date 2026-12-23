@@ -13,7 +13,7 @@ Black Friday, Cyber Monday, Christmas & New Year deals for developers, techies &
 
 <div align="center">
 
-<!-- stats:start -->🔥 <b>852 deals listed</b> · Updated Dec 23, 2026<!-- stats:end -->
+<!-- stats:start -->🔥 <b>853 deals listed</b> · Updated Dec 23, 2026<!-- stats:end -->
 
 🔎 **[Browse & search all deals](https://twf-nikhila.github.io/Awesome-Black-Friday-Cyber-Monday-deals/)** · 📬 **[Subscribe to get the best deals in your inbox](https://app.vbout.com/subscribe-twf/f/63323)**
 
@@ -70,7 +70,7 @@ Add it to your website, README, or launch post:
 # Table of Contents
 
 * 🎬 [Video, Audio & Podcasting](#-video-audio--podcasting) (63) - Video editing, AI video & music, screen recording, captions, podcasts
-* 🎤 [Dictation, Transcription & Voice](#-dictation-transcription--voice) (32) - Dictation, meeting notes & call recording, transcription, text to speech, AI voices
+* 🎤 [Dictation, Transcription & Voice](#-dictation-transcription--voice) (33) - Dictation, meeting notes & call recording, transcription, text to speech, AI voices
 * 📸 [Photo, Image & Screenshot](#-photo-image--screenshot) (53) - Image editing & compression, AI images, screenshots, color tools
 * 📝 [AI Assistants & Writing](#-ai-assistants--writing) (41) - AI chat apps, writing & rewriting, knowledge assistants, resumes
 * 🔍 [SEO & AI Search Visibility](#-seo--ai-search-visibility) (30) - SEO, backlinks, rankings, getting recommended by ChatGPT & co.
@@ -238,7 +238,7 @@ Add it to your website, README, or launch post:
 | [VoxWrite](https://voxwrite.app/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026#pricing) | Voice-to-text extension for Chrome, Edge and Brave that turns what you say in any text field into a finished email, message, post or note | ♾️ **30% OFF** Lifetime (€39.99 → €27.99) · code `BF2026` · or 30% off the first 4 months of the managed plan · code `BF2026SAAS` | 🟢 Nov 27, 2026 - Dec 31, 2026 |
 | [VoiceLeap](https://voiceleap.ai?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Mac app for near real-time voice-to-voice translation of calls, videos and shows, with live subtitles if you want them | ♾️ **25% OFF** Standard annual ($29 → $21.75/year) and Standard Lifetime ($49 → $36.75 once) · code `HOLIDAY_26` | 🟢 Nov 28, 2026 - Jan 3, 2027 |
 | [Scrabby: Transcribe Interviews](https://apps.apple.com/app/apple-store/id6835217364?pt=129192922&ct=twf&mt=8&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Private AI transcription that runs entirely on your iPhone, with transcripts that show who said what | 💸 ♾️ **50% OFF** the one-time unlock · auto-applied, no code | 🟢 Dec 21, 2026 - Jan 10, 2027 |
-| [Meetily](https://meetily.ai/buy-now?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=holiday2026) | Bot-free AI meeting notes for Mac and Windows, with transcription on your own computer · free open-source Community Edition | **45% OFF** Meetily Pro ($120 → $66) · code `HOLIDAY2026` (auto-applied) | Dec 20, 2026 - Jan 4, 2027 |
+| [Meetily](https://meetily.ai/buy-now?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=holiday2026) | Bot-free AI meeting notes for Mac and Windows, with transcription on your own computer · free open-source Community Edition | **45% OFF** Meetily Pro ($120 → $66) · code `HOLIDAY2026` (auto-applied) | 🟢 Dec 20, 2026 - Jan 4, 2027 |
 
 ## 📸 Photo, Image & Screenshot
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
