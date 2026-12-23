@@ -341,6 +341,8 @@ Add it to your website, README, or launch post:
 | [Rakazo](https://rakazo.com/black-friday?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Open-source platform for persistent AI agents, each with its own computer, memory and scheduled routines, reachable from Slack, Teams or email and working with Claude, ChatGPT or any model | **30% OFF** first year of any yearly plan (Standard $144 → $100.80/yr) · code `BLACKFRIDAY30` · new yearly subscriptions only | ~~Nov 27, 2026 - Nov 30, 2026~~ |
 | [Ghost](https://ghostformac.com/black-friday?ref=bf-nikhil&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | AI agent for Mac: say one sentence and it carries out the whole task across your apps, and writes in your voice | 💸 ♾️ **60% OFF** the licence ($249 → $99 once) · auto-applied · AI plan from $19/mo extra | ~~Nov 27, 2026 - Dec 1, 2026~~ |
 | [Off Grid AI Pro](https://getoffgridai.co/pro/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Private AI that runs on your own computer and phone: meeting notes, dictation, writing assistant and local AI chat | 💸 ♾️ **71% OFF** lifetime licence ($119 → $34.99) · auto-applied, no code · or first month free on monthly, code `CHRISTMAS` · up to 5 devices | 🟢 Nov 27, 2026 - Jan 2, 2027 |
+| [Notchi](https://notch.website/) | Local-first personal AI for Mac in the notch and menu bar — one continuing conversation, no account, managed models or BYOK, open source (MIT) | 💸 ♾️ **100% OFF** — download and claim by Dec 31, 2026, free forever (then $19 one-time) · no code needed | Dec 24, 2026 - Dec 31, 2026 |
+
 
 ## 🔍 SEO & AI Search Visibility
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -1097,3 +1099,4 @@ Add it to your website, README, or launch post:
 [StartupPerks](https://startupperks.co/black-friday?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) - Black Friday & Cyber Monday 2026 software deals for startups (AI, hosting, marketing, SEO and finance tools); companies list a deal free.
 
 [Startup Buffer Black Friday Deals](https://startupbuffer.com/black-friday?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) - 850+ Black Friday 2026 deals for founders on SaaS, AI and developer tools; makers list their deal free, with an optional $29 pin to the top.
+| 
