@@ -13,7 +13,7 @@ Black Friday, Cyber Monday, Christmas & New Year deals for developers, techies &
 
 <div align="center">
 
-<!-- stats:start -->🔥 <b>843 deals listed</b> · Updated Dec 23, 2026<!-- stats:end -->
+<!-- stats:start -->🔥 <b>852 deals listed</b> · Updated Dec 23, 2026<!-- stats:end -->
 
 🔎 **[Browse & search all deals](https://twf-nikhila.github.io/Awesome-Black-Friday-Cyber-Monday-deals/)** · 📬 **[Subscribe to get the best deals in your inbox](https://app.vbout.com/subscribe-twf/f/63323)**
 
@@ -75,19 +75,19 @@ Add it to your website, README, or launch post:
 * 📝 [AI Assistants & Writing](#-ai-assistants--writing) (41) - AI chat apps, writing & rewriting, knowledge assistants, resumes
 * 🔍 [SEO & AI Search Visibility](#-seo--ai-search-visibility) (30) - SEO, backlinks, rankings, getting recommended by ChatGPT & co.
 * 📣 [Marketing, Email & Lead Gen](#-marketing-email--lead-gen) (44) - Lead finding & outreach, email marketing, ads, analytics, launch directories
-* 💬 [Social Media Tools](#-social-media-tools) (21) - Scheduling, post & carousel creation, LinkedIn & X growth, social analytics
+* 💬 [Social Media Tools](#-social-media-tools) (23) - Scheduling, post & carousel creation, LinkedIn & X growth, social analytics
 * 💼 [Business & Operations](#-business--operations) (48) - Customer feedback & support, e-signature, contracts, scheduling, team admin
 * 💰 [Finance, Accounting & Investing](#-finance-accounting--investing) (21) - Invoicing, bookkeeping, budgets & expenses, subscriptions, stocks & trading
-* 🧑‍💻 [Developer Tools](#%E2%80%8D-developer-tools) (70) - Git, databases, APIs, debugging, testing, deploys, servers, monitoring
-* 🤖 [AI Coding Agents & MCP Tools](#-ai-coding-agents--mcp-tools) (20) - Coding agents, agent skills & workbenches, MCP servers, prompt testing
+* 🧑‍💻 [Developer Tools](#%E2%80%8D-developer-tools) (71) - Git, databases, APIs, debugging, testing, deploys, servers, monitoring
+* 🤖 [AI Coding Agents & MCP Tools](#-ai-coding-agents--mcp-tools) (21) - Coding agents, agent skills & workbenches, MCP servers, prompt testing
 * 🧱 [Boilerplates & Starter Kits](#-boilerplates--starter-kits) (20) - Code templates & components to ship a SaaS or app faster
 * 🎨 [UI Kits, Icons & Design Assets](#-ui-kits-icons--design-assets) (32) - Tailwind/React components, Figma kits, icons, themes, animations
 * 🌐 [Website Builders, No-Code & WordPress](#-website-builders-no-code--wordpress) (23) - Site builders, no-code & vibe-coding tools, WordPress themes & plugins
-* 💻 [Mac & Desktop Utilities](#-mac--desktop-utilities) (80) - Clipboard, window & Dock managers, launchers, menu bar, displays
+* 💻 [Mac & Desktop Utilities](#-mac--desktop-utilities) (81) - Clipboard, window & Dock managers, launchers, menu bar, displays
 * 🧹 [Disk, Files & Backup](#-disk-files--backup) (35) - Disk cleaners & analyzers, file managers & search, backup & sync
 * ✅ [Productivity, Notes & Focus](#-productivity-notes--focus) (66) - Notes, tasks, time tracking, focus & blocking, journaling, email
 * 🔐 [Security & Privacy](#-security--privacy) (34) - Pentesting, threat monitoring, encrypted email & files, privacy tools
-* 📱 [Lifestyle, Health & Travel](#-lifestyle-health--travel) (46) - Fitness, nutrition, travel, home & personal apps
+* 📱 [Lifestyle, Health & Travel](#-lifestyle-health--travel) (50) - Fitness, nutrition, travel, home & personal apps
 * 📚 [Courses & Books](#-courses--books) (42) - Courses, books, certifications & guides
 * 📩 [Newsletters, Communities & Databases](#-newsletters-communities--databases) (8) - Paid newsletters, communities, curated databases & lists
 * 🎁 [Free Stuff](#-free-stuff) (14) - Free credits, free plans, giveaways
@@ -447,8 +447,8 @@ Add it to your website, README, or launch post:
 | [1MarketingTool](https://1marketingtool.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Local-first marketing desktop app for AI campaigns, publishing to 17 networks and SEO audits | 💸 ♾️ **50% OFF** Pro one-time licence ($29 → $14.50) · code `BFDEALS50` · bundles **30% OFF** ([Complete](https://stoicsoft.com/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026), all 12 apps: $199 → $139.30) · code `BFDEALSBUNDLE30` | ~~Nov 19, 2026 - Nov 29, 2026~~ |
 | [Mash Fleet](https://mashfleet.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Lifetime bundle of five tools for X, LinkedIn, bookmarks, scheduling and analytics: Tweetsmash, LinkedMash, Agentmash, Schedulemash and Mashpulse | ♾️ **Lifetime bundle from $299, paid once** instead of $645/yr for the five plans · price rises every 5 buyers ($349, $399, up to $449) · no code needed | ~~Nov 28, 2026 - Dec 1, 2026~~ |
 | [post2all](https://www.post2all.com/pricing?utm_source=twf&utm_medium=deal-list&utm_campaign=christmas-2026) | Social media scheduler for 15 networks: let ChatGPT, Claude or your own agent draft and schedule posts, or do it yourself in the app | **25% to 40% OFF** the first year of yearly plans (Creator $190 → $142.50, Business $390 → $253.50, Agency $790 → $474) · auto-applied | 🟢 Dec 16, 2026 - Dec 25, 2026 |
-| [Tweetsmash](https://www.tweetsmash.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=newyear2027) | Organize and search your X bookmarks, sync them to Notion and Readwise, and turn them into posts | ♾️ **30% OFF** first payment on yearly plans and the Believer Pass lifetime deal ($198 → $138.60) · code `NEWYEAR30` | Dec 23, 2026 - Jan 5, 2027 |
-| [LinkedMash](https://linkedmash.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=newyear2027) | Export, organize and sync your saved LinkedIn posts, run your content workflow and track analytics | ♾️ **30% OFF** first payment on yearly plans and the lifetime deal ($198 → $138.60) · code `NEWYEAR30` | Dec 23, 2026 - Jan 5, 2027 |
+| [Tweetsmash](https://www.tweetsmash.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=newyear2027) | Organize and search your X bookmarks, sync them to Notion and Readwise, and turn them into posts | ♾️ **30% OFF** first payment on yearly plans and the Believer Pass lifetime deal ($198 → $138.60) · code `NEWYEAR30` | 🟢 Dec 23, 2026 - Jan 5, 2027 |
+| [LinkedMash](https://linkedmash.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=newyear2027) | Export, organize and sync your saved LinkedIn posts, run your content workflow and track analytics | ♾️ **30% OFF** first payment on yearly plans and the lifetime deal ($198 → $138.60) · code `NEWYEAR30` | 🟢 Dec 23, 2026 - Jan 5, 2027 |
 
 ## 💼 Business & Operations
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -600,7 +600,7 @@ Add it to your website, README, or launch post:
 | [LoupeKit](https://loupekit.com/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=lifetime-launch) | Browser extension that reads a page's tech stack, design tokens and box model, and scores how much looks AI generated | 💸 ♾️ **60% OFF** lifetime licence (€49.99 → €19.99) · no code needed | 🟢 Dec 14, 2026 - Jan 5, 2027 |
 | [Ofox DeepSeek Weekend Pass](https://ofox.ai/promo/deepseek-weekend?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=deepseek_weekend_1214&utm_content=offer_row) | Pay-as-you-go API for DeepSeek V4.1 Flash 1214 | 💸 **50% OFF** DeepSeek's official weekend rates ($0.075 input and $0.30 output per 1M tokens) · auto-applied | ~~Dec 19, 2026 - Dec 20, 2026~~ |
 | [PepeHost](https://pepehost.eu/en/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Minecraft server hosting from Poland with weekly billing from €0.99 and a free 7-day test server | **10% extra balance** on top-ups · code `PEPEHOST10` | 🟢 Dec 19, 2026 - Dec 31, 2026 |
-| [ScrapingRabbit](https://scrapingrabbit.com/pricing) | Web data API that returns public pages from search, shopping and social sites as JSON | **40% OFF** your first payment on any plan (Starter $19 → $11.40) · code `BLACKFRIDAY40` (auto-applied) | Nov 28, 2026 - Dec 31, 2026 |
+| [ScrapingRabbit](https://scrapingrabbit.com/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Web data API that returns public pages from search, shopping and social sites as JSON | **40% OFF** your first payment on any plan (Starter $19 → $11.40) · code `BLACKFRIDAY40` (auto-applied) | 🟢 Nov 28, 2026 - Dec 31, 2026 |
 
 ## 🤖 AI Coding Agents & MCP Tools
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -625,7 +625,7 @@ Add it to your website, README, or launch post:
 | [Fixa](https://fixa.dev/black-friday?utm_source=twf&utm_medium=deal-list&utm_campaign=bf2026) | AI software engineer with its own cloud machine: hand it a GitHub issue, get a tested pull request | 💸 **50% OFF** first year of yearly plans (Starter $96 → $48, Pro $240 → $120) · code `BLACKFRIDAY` | ~~Nov 19, 2026 - Dec 1, 2026~~ |
 | [Storewire](https://plugins.hackerman.ge?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Laravel package that lets an online store answer shoppers inside AI assistants, built on the official laravel/mcp (free MIT version: hackerman/storewire-lite) | **40% OFF** single store ($149 → $89) and unlimited ($349 → $209) · auto-applied, no code needed | ~~Nov 27, 2026 - Dec 2, 2026~~ |
 | [1AIVault](https://1aivault.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | One local memory vault for all your AI tools, served back to them over MCP | 💸 ♾️ **50% OFF** Pro one-time licence ($29 → $14.50) · code `BFDEALS50` · bundles **30% OFF** ([Complete](https://stoicsoft.com/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026), all 12 apps: $199 → $139.30) · code `BFDEALSBUNDLE30` | ~~Nov 19, 2026 - Nov 29, 2026~~ |
-| [Agentmash](https://agentmash.ai?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=newyear2027) | AI bookmark and knowledge vault across platforms, with semantic search and MCP access for your AI agents | **30% OFF** first payment on Agentmash Pro · code `NEWYEAR30` | Dec 23, 2026 - Jan 5, 2027 |
+| [Agentmash](https://agentmash.ai?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=newyear2027) | AI bookmark and knowledge vault across platforms, with semantic search and MCP access for your AI agents | **30% OFF** first payment on Agentmash Pro · code `NEWYEAR30` | 🟢 Dec 23, 2026 - Jan 5, 2027 |
 
 ## 🧱 Boilerplates & Starter Kits
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -797,7 +797,7 @@ Add it to your website, README, or launch post:
 | [Loadtide](https://macappkit.com/loadtide/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Native macOS download manager with multi-part downloads, resume, batch patterns and schedules | ♾️ **40% OFF** Pro (lifetime $14.99 → $8.99, yearly $6.99 → $4.19) · code `BF2026` | ~~Nov 24, 2026 - Dec 3, 2026~~ |
 | [Uptend](https://macappkit.com/uptend/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Native macOS app updater for direct downloads, Homebrew and Mac App Store apps | **40% OFF** Pro first year ($9.99 → $5.99) · code `BF2026` | ~~Nov 24, 2026 - Dec 3, 2026~~ |
 | [NeoTiler](https://getneotiler.com/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=ny30) | Native macOS window manager with keyboard shortcuts, custom snap areas, trackpad gestures and live Dock previews | ♾️ **30% OFF** lifetime ($9.99 → $6.99) · code `NY30` (auto-applied) | 🟢 Dec 12, 2026 - Jan 4, 2027 |
-| [LeafyApp](https://getleafyapp.com/?ref=twf-deals) | Mac app that explains any word on your screen in the sentence it's in, even in a PDF or a video | 💸 **83% OFF** first year of Pro ($59.99 → $9.99), or first month $6.99 → $1.50 · auto-applied, no code | Dec 22, 2026 - Dec 31, 2026 |
+| [LeafyApp](https://getleafyapp.com/?ref=twf-deals&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Mac app that explains any word on your screen in the sentence it's in, even in a PDF or a video | 💸 **83% OFF** first year of Pro ($59.99 → $9.99), or first month $6.99 → $1.50 · auto-applied, no code | 🟢 Dec 22, 2026 - Dec 31, 2026 |
 
 ## 🧹 Disk, Files & Backup
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -995,10 +995,10 @@ Add it to your website, README, or launch post:
 | [Grid Hound](https://gridhound.app/pricing/?utm_source=twf&utm_medium=deals&utm_campaign=holiday-2026) | Plans MGRS land-navigation lanes on Mac or Windows, with true-scale USGS prints on Mac · free to start | 💸 ♾️ **50% OFF** one-time licence ($29 → $14.50) · code `HOLIDAY` | 🟢 Dec 6, 2026 - Dec 24, 2026 |
 | [Undersleep](https://apps.apple.com/app/apple-store/id6803688584?pt=129192922&ct=twf&mt=8&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | iPhone and Apple Watch app that shows your last two weeks of sleep in one number | 💸 ♾️ **50% OFF** the one-time unlock · auto-applied, no code | 🟢 Dec 21, 2026 - Jan 10, 2027 |
 | [Dropify](https://dropify.cloud/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Alerts for drops, restocks and price changes at official artist and brand stores | ♾️ **$15 lifetime** All Access (then $25) · auto-applied, no code | 🟢 Dec 22, 2026 - Dec 28, 2026 |
-| [Crumb](https://apps.apple.com/app/id6839725225) | Recipe keeper for iPhone that saves recipes from websites, photos or text and shows them one step at a time while you cook | 💸 ♾️ **60% OFF** lifetime ($4.99 → $1.99) · no code needed (US prices) | Dec 24, 2026 - Dec 31, 2026 |
-| [Duo Deck](https://apps.apple.com/app/id6839725494) | Question cards for couples on one iPhone, with would-you-rather pairs and a "Know me" quiz | 💸 ♾️ **50% OFF** lifetime ($3.99 → $1.99) · no code needed (US prices) | Dec 24, 2026 - Dec 31, 2026 |
-| [Oddball](https://apps.apple.com/app/id6839720335) | Imposter word game for 3 to 20 people passing one iPhone, offline and without ads | ♾️ **33% OFF** lifetime ($2.99 → $1.99) · no code needed (US prices) | Dec 24, 2026 - Dec 31, 2026 |
-| [Northglow](https://apps.apple.com/app/id6839725699) | Aurora forecast for iPhone that combines aurora chance, cloud and darkness into one score for where you are | 💸 ♾️ **60% OFF** lifetime ($4.99 → $1.99) · no code needed (US prices) | Dec 24, 2026 - Dec 31, 2026 |
+| [Crumb](https://apps.apple.com/app/id6839725225?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Recipe keeper for iPhone that saves recipes from websites, photos or text and shows them one step at a time while you cook | 💸 ♾️ **60% OFF** lifetime ($4.99 → $1.99) · no code needed (US prices) | ⏳ Dec 24, 2026 - Dec 31, 2026 |
+| [Duo Deck](https://apps.apple.com/app/id6839725494?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Question cards for couples on one iPhone, with would-you-rather pairs and a "Know me" quiz | 💸 ♾️ **50% OFF** lifetime ($3.99 → $1.99) · no code needed (US prices) | ⏳ Dec 24, 2026 - Dec 31, 2026 |
+| [Oddball](https://apps.apple.com/app/id6839720335?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Imposter word game for 3 to 20 people passing one iPhone, offline and without ads | ♾️ **33% OFF** lifetime ($2.99 → $1.99) · no code needed (US prices) | ⏳ Dec 24, 2026 - Dec 31, 2026 |
+| [Northglow](https://apps.apple.com/app/id6839725699?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Aurora forecast for iPhone that combines aurora chance, cloud and darkness into one score for where you are | 💸 ♾️ **60% OFF** lifetime ($4.99 → $1.99) · no code needed (US prices) | ⏳ Dec 24, 2026 - Dec 31, 2026 |
 
 ## 📚 Courses & Books
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
