@@ -628,7 +628,7 @@ Add it to your website, README, or launch post:
 | [1AIVault](https://1aivault.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | One local memory vault for all your AI tools, served back to them over MCP | 💸 ♾️ **50% OFF** Pro one-time licence ($29 → $14.50) · code `BFDEALS50` · bundles **30% OFF** ([Complete](https://stoicsoft.com/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026), all 12 apps: $199 → $139.30) · code `BFDEALSBUNDLE30` | ~~Nov 19, 2026 - Nov 29, 2026~~ |
 | [Agentmash](https://agentmash.ai?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=newyear2027) | AI bookmark and knowledge vault across platforms, with semantic search and MCP access for your AI agents | **30% OFF** first payment on Agentmash Pro · code `NEWYEAR30` | 🟢 Dec 23, 2026 - Jan 5, 2027 |
 
-## 🧱 Boilerplates & Starter Kits
+| [Relaybrook n8n Workflow Packs](https://relaybrook.bytesell.app) | Ready-to-import n8n automation packs: AI lead enrichment, AI inbox triage, content repurposing, crypto alerts | **40% OFF** all packs · code `BLACKFRIDAY40` | Nov 18, 2026 - Dec 1, 2026 |
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
 |:-:|:-:|:-:|:-:|
 | [ShipAhead](https://shipahe.ad?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Ship your SaaS in a weekend with Nuxt Starter Kit | 💸 ♾️ **50% OFF** · auto-applied | 🟢 Nov 1, 2026 - Dec 31, 2026 |
