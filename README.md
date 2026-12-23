@@ -598,6 +598,7 @@ Add it to your website, README, or launch post:
 | [LoupeKit](https://loupekit.com/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=lifetime-launch) | Browser extension that reads a page's tech stack, design tokens and box model, and scores how much looks AI generated | 💸 ♾️ **60% OFF** lifetime licence (€49.99 → €19.99) · no code needed | 🟢 Dec 14, 2026 - Jan 5, 2027 |
 | [Ofox DeepSeek Weekend Pass](https://ofox.ai/promo/deepseek-weekend?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=deepseek_weekend_1214&utm_content=offer_row) | Pay-as-you-go API for DeepSeek V4.1 Flash 1214 | 💸 **50% OFF** DeepSeek's official weekend rates ($0.075 input and $0.30 output per 1M tokens) · auto-applied | ~~Dec 19, 2026 - Dec 20, 2026~~ |
 | [PepeHost](https://pepehost.eu/en/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Minecraft server hosting from Poland with weekly billing from €0.99 and a free 7-day test server | **10% extra balance** on top-ups · code `PEPEHOST10` | 🟢 Dec 19, 2026 - Dec 31, 2026 |
+| [ScrapingRabbit](https://scrapingrabbit.com/pricing) | Web data API that returns public pages from search, shopping and social sites as JSON | **40% OFF** your first payment on any plan (Starter $19 → $11.40) · code `BLACKFRIDAY40` (auto-applied) | Nov 28, 2026 - Dec 31, 2026 |
 
 ## 🤖 AI Coding Agents & MCP Tools
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
