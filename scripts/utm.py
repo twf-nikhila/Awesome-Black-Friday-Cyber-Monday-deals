@@ -9,7 +9,8 @@ from urllib.parse import parse_qsl, urlsplit
 
 SOURCE = "awesome-black-friday-deals"
 CAMPAIGN = "bfcm2026"
-SKIP_HOSTS = ("github.com", "img.shields.io", "twf-nikhila.github.io")
+# spriteai.io asked to keep its links untagged (PR #1169)
+SKIP_HOSTS = ("github.com", "img.shields.io", "twf-nikhila.github.io", "spriteai.io")
 
 
 def add_utm(url, medium):
