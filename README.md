@@ -296,6 +296,7 @@ Add it to your website, README, or launch post:
 | [SnapTrellis](https://snaptrellis.com/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Turns several Mac screenshots into one clear image with numbered steps, labels and arrows, ready to copy or share (macOS 14+) | 💸 ♾️ **50% OFF** the one-time unlock ($19.99 → $9.99, U.S. Mac App Store) · no code needed · free download, first five merges free | ~~Nov 27, 2026 - Dec 1, 2026~~ |
 | [Store Shot Preflight](https://itch.io/s/227947/store-shot-preflight-black-friday-offer?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Offline batch checker for App Store screenshots: dimensions, transparency and missing localized shots | 💸 ♾️ **75% OFF** one-time ($19 → $4.75) · auto-applied, no code | ~~Nov 30, 2026 - Dec 2, 2026~~ |
 | [BriefPic](https://briefpic.app/en/trial?utm_source=twf-nikhila&utm_medium=directory&utm_campaign=holiday2026) | Make printable holiday menus and gift certificates in a browser | 💸 **50% OFF** the one-time Starter Pack ($3.99 → $1.99) · 450 non-expiring HD credits · code `XMAS50` | 🟢 Dec 1, 2026 - Dec 25, 2026 |
+| [image2ai](https://image2ai.cloud/ai-image-generator-christmas-sale) | AI image generator and photo editor in the browser | **16% to 20% OFF** yearly plans (Pro $226.80 → $190.80, Max $418.80 → $334.80 a year; renews at the sale price) · auto-applied | Dec 2, 2026 - Jan 2, 2027 |
 
 ## 📝 AI Assistants & Writing
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
