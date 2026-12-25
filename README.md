@@ -13,7 +13,7 @@ Black Friday, Cyber Monday, Christmas & New Year deals for developers, techies &
 
 <div align="center">
 
-<!-- stats:start -->🔥 <b>857 deals listed</b> · Updated Dec 24, 2026<!-- stats:end -->
+<!-- stats:start -->🔥 <b>858 deals listed</b> · Updated Dec 25, 2026<!-- stats:end -->
 
 🔎 **[Browse & search all deals](https://twf-nikhila.github.io/Awesome-Black-Friday-Cyber-Monday-deals/)** · 📬 **[Subscribe to get the best deals in your inbox](https://app.vbout.com/subscribe-twf/f/63323)**
 
@@ -71,7 +71,7 @@ Add it to your website, README, or launch post:
 
 * 🎬 [Video, Audio & Podcasting](#-video-audio--podcasting) (63) - Video editing, AI video & music, screen recording, captions, podcasts
 * 🎤 [Dictation, Transcription & Voice](#-dictation-transcription--voice) (33) - Dictation, meeting notes & call recording, transcription, text to speech, AI voices
-* 📸 [Photo, Image & Screenshot](#-photo-image--screenshot) (53) - Image editing & compression, AI images, screenshots, color tools
+* 📸 [Photo, Image & Screenshot](#-photo-image--screenshot) (54) - Image editing & compression, AI images, screenshots, color tools
 * 📝 [AI Assistants & Writing](#-ai-assistants--writing) (41) - AI chat apps, writing & rewriting, knowledge assistants, resumes
 * 🔍 [SEO & AI Search Visibility](#-seo--ai-search-visibility) (30) - SEO, backlinks, rankings, getting recommended by ChatGPT & co.
 * 📣 [Marketing, Email & Lead Gen](#-marketing-email--lead-gen) (44) - Lead finding & outreach, email marketing, ads, analytics, launch directories
@@ -296,7 +296,7 @@ Add it to your website, README, or launch post:
 | [SnapTrellis](https://snaptrellis.com/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Turns several Mac screenshots into one clear image with numbered steps, labels and arrows, ready to copy or share (macOS 14+) | 💸 ♾️ **50% OFF** the one-time unlock ($19.99 → $9.99, U.S. Mac App Store) · no code needed · free download, first five merges free | ~~Nov 27, 2026 - Dec 1, 2026~~ |
 | [Store Shot Preflight](https://itch.io/s/227947/store-shot-preflight-black-friday-offer?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Offline batch checker for App Store screenshots: dimensions, transparency and missing localized shots | 💸 ♾️ **75% OFF** one-time ($19 → $4.75) · auto-applied, no code | ~~Nov 30, 2026 - Dec 2, 2026~~ |
 | [BriefPic](https://briefpic.app/en/trial?utm_source=twf-nikhila&utm_medium=directory&utm_campaign=holiday2026) | Make printable holiday menus and gift certificates in a browser | 💸 **50% OFF** the one-time Starter Pack ($3.99 → $1.99) · 450 non-expiring HD credits · code `XMAS50` | 🟢 Dec 1, 2026 - Dec 25, 2026 |
-| [image2ai](https://image2ai.cloud/ai-image-generator-christmas-sale) | AI image generator and photo editor in the browser | **16% to 20% OFF** yearly plans (Pro $226.80 → $190.80, Max $418.80 → $334.80 a year; renews at the sale price) · auto-applied | Dec 2, 2026 - Jan 2, 2027 |
+| [image2ai](https://image2ai.cloud/ai-image-generator-christmas-sale?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | AI image generator and photo editor in the browser | **16% to 20% OFF** yearly plans (Pro $226.80 → $190.80, Max $418.80 → $334.80 a year; renews at the sale price) · auto-applied | 🟢 Dec 2, 2026 - Jan 2, 2027 |
 
 ## 📝 AI Assistants & Writing
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -904,7 +904,7 @@ Add it to your website, README, or launch post:
 | [Foca](https://foca.work/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Calm Pomodoro timer for iPhone and Mac, with ambient sounds and guided stretch breaks (iPhone and Mac are separate purchases) | ♾️ **47% OFF** lifetime access ($14.99 → $7.99, US App Store) · no code needed | ~~Nov 27, 2026 - Dec 1, 2026~~ |
 | [Dayfold](https://foca.work/dayfold.html?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Countdown and anniversary widgets for iPhone: pin birthdays, trips and other moments on your Home Screen and Lock Screen | ♾️ **47% OFF** lifetime access ($14.99 → $7.99, US App Store) · no code needed | ~~Nov 27, 2026 - Dec 1, 2026~~ |
 | [Fridge: Lock Screen Notes](https://apps.apple.com/app/id6794317782?pt=128535281&ct=bf26-twf-awesome&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Shopping list or to-do note on your iPhone Lock Screen that you tick off without unlocking, shareable with family | ♾️ **40% OFF** Fridge Plus Lifetime, one-time ($4.99 → $2.99, US App Store; local prices vary) · no code needed | ~~Nov 26, 2026 - Dec 1, 2026~~ |
-| [Nearleaf](https://nearleaf.page?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | One note for typing and a second page for doodles, with encrypted sync across devices | **33% OFF** the first year of Pro Yearly for new subscribers ($14.99 → $9.99 in the US; other prices vary) · auto-applied | Dec 20, 2026 - Jan 4, 2027 |
+| [Nearleaf](https://nearleaf.page?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | One note for typing and a second page for doodles, with encrypted sync across devices | **33% OFF** the first year of Pro Yearly for new subscribers ($14.99 → $9.99 in the US; other prices vary) · auto-applied | 🟢 Dec 20, 2026 - Jan 4, 2027 |
 | [WidgetsForNotion](https://widgetsfornotion.com/premium?ref=twf-bf&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Widgets you embed in Notion pages: a live Google or Outlook calendar, a world clock and a photo vision board | 💸 ♾️ **50% OFF** Lifetime ($19 → $9.50) · code `BLACKFRIDAY` | ~~Nov 25, 2026 - Nov 30, 2026~~ |
 | [FlowDraw](https://flowdraw.com/black-friday?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | AI diagram and whiteboard tool: turn a prompt, notes, a PDF or a Word file into an editable flowchart, mind map or ER diagram | 💸 ♾️ **Up to 80% OFF** lifetime ($99 → $19 for the first 10 buyers, then the discount drops 10% per stage) · no code needed | ~~Nov 27, 2026 - Dec 8, 2026~~ |
 | [Coffee](https://coffeetext.app?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Native Markdown notes app for Mac, iPhone and iPad that keeps plain .md files in your own folder and answers sums beside the line | **30% OFF** the first payment (first month $4 → $2.80, first year $35 → $24.50, two-year licence $95 → $66.50) · auto-applied, no code | ~~Nov 24, 2026 - Dec 8, 2026~~ |
