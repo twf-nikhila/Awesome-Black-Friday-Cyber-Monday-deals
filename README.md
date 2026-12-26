@@ -689,6 +689,7 @@ Add it to your website, README, or launch post:
 | [LogoGoGo](https://logogogo.app/?utm_source=twf-nikhila&utm_medium=github&utm_campaign=bf2026) | Turn one master SVG logo into every color version, with vector, PNG and favicon export and a permanent branded client portal for brand designers | 💸 **50% OFF** Annual Pro ($190 → $95/yr) and Studio ($490 → $245/yr) · code `BF50` | ~~Nov 26, 2026 - Nov 30, 2026~~ |
 | [QuietCraft UI Pro](https://jumpertheme.gumroad.com/l/quietcraft-ui-pro/FIRST50?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | React 19 and Tailwind CSS v4 component kit: 24 components, dark and light themes and Figma tokens | 💸 ♾️ **60% OFF** for the first 10 buyers ($5 → $2) · code `FIRST10` · then 40% off ($3) · code `FIRST50` | ~~Nov 27, 2026 - Dec 1, 2026~~ |
 | [SpriteAI.io](https://spriteai.io/christmas-sale) | Create matching game sprites, icons and interface art for 2D games | **15% OFF** the first year of annual plans · plus a $19 Holiday Pack (800 non-expiring credits) · auto-applied | 🟢 Dec 22, 2026 - Jan 6, 2027 |
+| [ssych](https://ssych.com/library/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=christmas2026) | React and shadcn/ui components for trading, fintech and dashboard screens: 110 free, 28 Pro and 15 full screens | ♾️ **40% OFF** lifetime ($239 → $143.40) · no code needed | Dec 25, 2026 - Dec 31, 2026 |
 
 ## 🌐 Website Builders, No-Code & WordPress
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
