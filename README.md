@@ -1084,6 +1084,7 @@ Add it to your website, README, or launch post:
 | [MeowChat: Cat Translator & Toy](https://apps.apple.com/us/app/meowchat-cat-translator-toy/id6469098971?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Cat meow translator, cat soundboard and daily cat mood log for iPhone and iPad | **FREE** lifetime Remove Ads unlock (normally $4.99; separate from the optional VIP subscription) · auto-applied in app | ~~Dec 14, 2026 - Dec 17, 2026~~ |
 | [Healia: Sleep Score & Recovery](https://apps.apple.com/us/app/healia-sleep-score-recovery/id6812623223?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=christmas2026) | Sleep score, recovery and readiness for Apple Watch and iPhone, on-device with no account needed | **FREE** Lifetime Pro (normally $24.99) · no code needed | 🟢 Dec 26, 2026 - Dec 27, 2026 |
 | [Notchi](https://notch.website/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Local-first, open-source personal AI for the Mac notch and menu bar, with no account needed | **FREE forever** if you download and claim it by Dec 31 (then $19 one-time) · no code needed | 🟢 Dec 24, 2026 - Dec 31, 2026 |
+| [ReadySetSay](https://readysetsay.com/free) | 12 calm picture games for iPhone and iPad that a child of about 2 to 7 plays with a grown-up, made with late talkers in mind | 💸 ♾️ **FREE** lifetime unlock of all 12 games (normally $4.99) · no code needed | Dec 22, 2026 - Jan 4, 2027 |
 
 # 📅 Previous years
 
