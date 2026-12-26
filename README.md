@@ -13,7 +13,7 @@ Black Friday, Cyber Monday, Christmas & New Year deals for developers, techies &
 
 <div align="center">
 
-<!-- stats:start -->🔥 <b>858 deals listed</b> · Updated Dec 25, 2026<!-- stats:end -->
+<!-- stats:start -->🔥 <b>858 deals listed</b> · Updated Dec 26, 2026<!-- stats:end -->
 
 🔎 **[Browse & search all deals](https://twf-nikhila.github.io/Awesome-Black-Friday-Cyber-Monday-deals/)** · 📬 **[Subscribe to get the best deals in your inbox](https://app.vbout.com/subscribe-twf/f/63323)**
 
@@ -1079,7 +1079,7 @@ Add it to your website, README, or launch post:
 | [CueLens: Floating Teleprompter](https://apps.apple.com/us/app/cuelens-floating-teleprompter/id6846530198?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Floating teleprompter for iPhone that hovers over TikTok, Reels, YouTube, CapCut and Zoom, with voice-follow scrolling | **FREE** Lifetime Pro in-app purchase (normally $69.99) · no code needed | ~~Dec 14, 2026 - Dec 17, 2026~~ |
 | [VeloSign: Fill & Sign PDF](https://apps.apple.com/us/app/velosign-fill-sign-pdf/id6846526528?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | On-device iPhone PDF signer, form filler and scanner | **FREE** Lifetime Pro in-app purchase (normally $49.99) · no code needed | ~~Dec 14, 2026 - Dec 17, 2026~~ |
 | [MeowChat: Cat Translator & Toy](https://apps.apple.com/us/app/meowchat-cat-translator-toy/id6469098971?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Cat meow translator, cat soundboard and daily cat mood log for iPhone and iPad | **FREE** lifetime Remove Ads unlock (normally $4.99; separate from the optional VIP subscription) · auto-applied in app | ~~Dec 14, 2026 - Dec 17, 2026~~ |
-| [Healia: Sleep Score & Recovery](https://apps.apple.com/us/app/healia-sleep-score-recovery/id6812623223?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=christmas2026) | Sleep score, recovery and readiness for Apple Watch and iPhone, on-device with no account needed | **FREE** Lifetime Pro (normally $24.99) · no code needed | ⏳ Dec 26, 2026 - Dec 27, 2026 |
+| [Healia: Sleep Score & Recovery](https://apps.apple.com/us/app/healia-sleep-score-recovery/id6812623223?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=christmas2026) | Sleep score, recovery and readiness for Apple Watch and iPhone, on-device with no account needed | **FREE** Lifetime Pro (normally $24.99) · no code needed | 🟢 Dec 26, 2026 - Dec 27, 2026 |
 | [Notchi](https://notch.website/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Local-first, open-source personal AI for the Mac notch and menu bar, with no account needed | **FREE forever** if you download and claim it by Dec 31 (then $19 one-time) · no code needed | 🟢 Dec 24, 2026 - Dec 31, 2026 |
 
 # 📅 Previous years
