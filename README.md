@@ -1107,3 +1107,4 @@ Add it to your website, README, or launch post:
 [StartupPerks](https://startupperks.co/new-year-deals?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=ny2027) - New Year 2027 software deals for startups (AI, hosting, marketing, SEO and finance tools), with the last day where the company states one; companies list a deal free.
 
 [Startup Buffer Black Friday Deals](https://startupbuffer.com/black-friday?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) - 850+ Black Friday 2026 deals for founders on SaaS, AI and developer tools; makers list their deal free, with an optional $29 pin to the top.
+| [TrueVial: Bubble Level Tool](https://apps.apple.com/us/app/truevial-bubble-level-tool/id6852155103) | 12-in-1 iPhone bubble level, laser, 2D/3D angle finder, metal detector & ruler. Zero ads. | **100% OFF** Lifetime Pro ($29.99 → $0.00) | Through Jan 1, 2027 |
