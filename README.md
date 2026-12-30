@@ -1107,3 +1107,5 @@ Add it to your website, README, or launch post:
 [StartupPerks](https://startupperks.co/new-year-deals?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=ny2027) - New Year 2027 software deals for startups (AI, hosting, marketing, SEO and finance tools), with the last day where the company states one; companies list a deal free.
 
 [Startup Buffer Black Friday Deals](https://startupbuffer.com/black-friday?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) - 850+ Black Friday 2026 deals for founders on SaaS, AI and developer tools; makers list their deal free, with an optional $29 pin to the top.
+
+[AIreceptionists.cc](https://aireceptionists.cc/deals?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) - Christmas and New Year 2027 deals and free trials from AI receptionist and business phone vendors for small businesses, each quoted from the vendor's own page with its end date.
