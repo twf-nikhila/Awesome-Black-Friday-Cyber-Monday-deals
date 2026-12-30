@@ -1085,6 +1085,7 @@ Add it to your website, README, or launch post:
 | [Healia: Sleep Score & Recovery](https://apps.apple.com/us/app/healia-sleep-score-recovery/id6812623223?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=christmas2026) | Sleep score, recovery and readiness for Apple Watch and iPhone, on-device with no account needed | **FREE** Lifetime Pro (normally $24.99) · no code needed | ~~Dec 26, 2026 - Dec 27, 2026~~ |
 | [Notchi](https://notch.website/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Local-first, open-source personal AI for the Mac notch and menu bar, with no account needed | **FREE forever** if you download and claim it by Dec 31 (then $19 one-time) · no code needed | 🟢 Dec 24, 2026 - Dec 31, 2026 |
 | [ReadySetSay](https://readysetsay.com/free?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | 12 calm picture games for iPhone and iPad that a child of about 2 to 7 plays with a grown-up, made with late talkers in mind | **FREE** lifetime unlock of all 12 games (normally $4.99) · no code needed | 🟢 Dec 22, 2026 - Jan 4, 2027 |
+| [TrueVial: Bubble Level Tool](https://apps.apple.com/us/app/truevial-bubble-level-tool/id6852155103) | 12-in-1 iPhone bubble level, laser level, angle finder, metal detector and ruler, with no ads | **FREE** Lifetime Pro (normally $29.99) · no code needed | Dec 30, 2026 - Jan 1, 2027 |
 
 # 📅 Previous years
 
