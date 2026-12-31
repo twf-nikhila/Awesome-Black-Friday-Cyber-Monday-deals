@@ -507,6 +507,8 @@ Add it to your website, README, or launch post:
 | [Unedited Photo Checklist for Etsy Sellers](https://firstmoverprojects.gumroad.com/l/lnfgc/CYBER26?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Real-photo listing audit kit: check each listing against Etsy's unedited-photo rule (not affiliated with Etsy) | **25% OFF** · code `CYBER26` | ~~Nov 28, 2026 - Nov 30, 2026~~ |
 | [TruckerSheetWorks](https://truckersheetworks.gumroad.com/l/lquvha?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Spreadsheet bundle for truck owner-operators: load profit calculator, cost-per-mile tracker and IFTA fuel tax tracker for Excel and Google Sheets | **20% OFF** the Owner-Operator Complete Toolkit ($59 → $47.20) · code `DECEMBER20` | 🟢 Dec 1, 2026 - Dec 31, 2026 |
 
+| [WareRushAI](https://warerushai.com/vs/baselinker) | Zero-commission (0% GMV) omnichannel e-commerce ERP & BaseLinker alternative syncing 165+ marketplaces, 60+ carriers, and real-time warehouse inventory with AI/MCP automation | **Free Forever Starter tier** + **20% OFF** annual plans | Ongoing 2026-2027 |
+
 ## 💰 Finance, Accounting & Investing
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
 |:-:|:-:|:-:|:-:|
