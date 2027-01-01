@@ -606,6 +606,7 @@ Add it to your website, README, or launch post:
 | [Ofox DeepSeek Weekend Pass](https://ofox.ai/promo/deepseek-weekend?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=deepseek_weekend_1214&utm_content=offer_row) | Pay-as-you-go API for DeepSeek V4.1 Flash 1214 | 💸 **50% OFF** DeepSeek's official weekend rates ($0.075 input and $0.30 output per 1M tokens) · auto-applied | ~~Dec 19, 2026 - Dec 20, 2026~~ |
 | [PepeHost](https://pepehost.eu/en/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Minecraft server hosting from Poland with weekly billing from €0.99 and a free 7-day test server | **10% extra balance** on top-ups · code `PEPEHOST10` | ~~Dec 19, 2026 - Dec 31, 2026~~ |
 | [ScrapingRabbit](https://scrapingrabbit.com/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Web data API that returns public pages from search, shopping and social sites as JSON | **40% OFF** your first payment on any plan (Starter $19 → $11.40) · code `BLACKFRIDAY40` (auto-applied) | ~~Nov 28, 2026 - Dec 31, 2026~~ |
+| [Lost ACK CI](https://okyono.gumroad.com/l/lost-ack-ci/ack2027?utm_source=twf-github&utm_medium=deal-list&utm_campaign=newyear2027) | Offline Python tests that catch duplicate bookings when an agent retries after a timeout. | 💸 ♾️ **50% OFF** one-time purchase · $39 → $19.50 · code `ACK2027` | Jan 1, 2027 - Jan 10, 2027 |
 
 ## 🤖 AI Coding Agents & MCP Tools
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
