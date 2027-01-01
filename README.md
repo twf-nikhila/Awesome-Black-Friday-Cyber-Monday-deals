@@ -13,7 +13,7 @@ Black Friday, Cyber Monday, Christmas & New Year deals for developers, techies &
 
 <div align="center">
 
-<!-- stats:start -->🔥 <b>864 deals listed</b> · Updated Dec 31, 2026<!-- stats:end -->
+<!-- stats:start -->🔥 <b>864 deals listed</b> · Updated Jan 1, 2027<!-- stats:end -->
 
 🔎 **[Browse & search all deals](https://twf-nikhila.github.io/Awesome-Black-Friday-Cyber-Monday-deals/)** · 📬 **[Subscribe to get the best deals in your inbox](https://app.vbout.com/subscribe-twf/f/63323)**
 
@@ -724,7 +724,7 @@ Add it to your website, README, or launch post:
 ## 💻 Mac & Desktop Utilities
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
 |:-:|:-:|:-:|:-:|
-| [AppsByMo](https://appsbymo.app/?ref=twf-bf&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | 15 native, private Mac apps from one independent developer (Cue, Scry, Wick, Margin and more), no accounts needed | ♾️ **40% OFF** 15 Mac apps bought direct · code `NEWYEAR40` | ⏳ Jan 1, 2027 - Jan 7, 2027 |
+| [AppsByMo](https://appsbymo.app/?ref=twf-bf&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | 15 native, private Mac apps from one independent developer (Cue, Scry, Wick, Margin and more), no accounts needed | ♾️ **40% OFF** 15 Mac apps bought direct · code `NEWYEAR40` | 🟢 Jan 1, 2027 - Jan 7, 2027 |
 | [MacPlus Software Mac apps](https://noteifyapp.com/apps/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | 11 native Mac utilities for windows, Dock and productivity: DockView 2, ActiveDock 2, SuperTab 7, Quick Exposé 3 and more. | ♾️ **30% OFF** all apps incl. lifetime licenses · code `MACPLUSBLACKFRIDAY26` · e.g. DockView 2 $14.99 → $10.49, Lifetime $49.99 → $34.99 | ~~Nov 1, 2026 - Nov 30, 2026~~ |
 | [SupaSidebar](https://supasidebar.com?r=twf&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Arc-like sidebar for all browsers · view or fuzzy search open tabs, bookmarks and Finder files, one shortcut away | 💸 ♾️ **50% OFF** Lifetime ($79 → $39.50) · code `SIDEBARBF50` | ~~Nov 9, 2026 - Dec 7, 2026~~ |
 | [ClipAudit](https://clipaudit.app?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | macOS clipboard manager that detects 700+ types of API keys and secrets and keeps them out of shell history and apps reading the clipboard | ♾️ **40% OFF** ($29 → $17.40) · code `BLACKFRIDAY2026` | ~~Nov 27, 2026 - Dec 1, 2026~~ |
